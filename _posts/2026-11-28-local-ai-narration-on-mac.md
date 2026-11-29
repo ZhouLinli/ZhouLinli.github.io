@@ -14,6 +14,12 @@ I make videos about institutional research methods, AI, and professional develop
 
 I wanted to save my voice once, paste a new script whenever I had one, and get an audio track I could edit in iMovie. I built Narration Studio, a browser interface that runs locally on an Apple Silicon Mac.
 
+## Why I built this for institutional research and BI teams
+
+When I send a program review report to a department chair, the next questions often come after the meeting. Which students are included? How should I read this change? Can I share this chart with my faculty? Institutional research and business intelligence teams answer these questions every day. A short narrated walkthrough gives campus colleagues something they can replay or share, including people who missed the meeting. The same approach works for a new dashboard, a survey results briefing, or a recorded presentation.
+
+I built Narration Studio to make those recordings easier to prepare and revise. The download includes a small Mac app with a local browser interface and a Terminal launcher. It uses the existing Qwen3-TTS model through MLX Audio. My contribution was building the workflow that saves a voice sample, splits long scripts automatically, and turns the result into a single WAV file for slides or a screen recording. If a chart changes, you can regenerate the narration for that section and replace just that clip in your editor.
+
 ## Download and start Narration Studio
 
 1. On an Apple Silicon Mac, install [Homebrew](https://brew.sh/) if needed. Open Terminal and run `brew install uv ffmpeg`.
@@ -53,6 +59,10 @@ A short test makes it easier to hear whether the model gets the terminology and 
 ## Edit the narration in iMovie
 
 I keep the exported PCM WAV as my editing copy. I import it into iMovie and place it beneath the visuals in the timeline. Each language version gets its own pacing for charts, titles, and transitions. A short, silent digital-avatar clip can be reused across versions while the narration changes.
+
+## What I’d try first
+
+Pick one chart and one question you already hear from campus colleagues. If survey participation rose from 30% to 45%, record a short explanation of who was invited, who responded, and what that change tells you about the results. Before sharing, listen with the chart on screen. Check that the audio says *15 percentage points*, that the group names match the chart labels, and that listeners hear any caveat before drawing a conclusion. The analyst still decides what the data can support. A short walkthrough can give everyone a shared starting point for a live discussion about why the results changed or what to do next.
 
 ## Code and setup
 
