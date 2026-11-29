@@ -16,9 +16,15 @@ I wanted to save my voice once, paste a new script whenever I had one, and get a
 
 ## Why I built this for institutional research and BI teams
 
-When I send a program review report to a department chair, the next questions often come after the meeting. Which students are included? How should I read this change? Can I share this chart with my faculty? Institutional research and business intelligence teams answer these questions every day. A short narrated walkthrough gives campus colleagues something they can replay or share, including people who missed the meeting. The same approach works for a new dashboard, a survey results briefing, or a recorded presentation.
+Some questions come up every time a report goes out. Which students are counted in this retention rate? Which dashboard filter should a department chair use for program review? How should we read a survey result when the mix of respondents has changed? These are good candidates for a short recorded walkthrough. A team can send the same explanation to multiple departments, use it again when onboarding new dashboard users, and let people pause or replay the section they need.
 
-I built Narration Studio to make those recordings easier to prepare and revise. The download includes a small Mac app with a local browser interface and a Terminal launcher. It uses the existing Qwen3-TTS model through MLX Audio. My contribution was building the workflow that saves a voice sample, splits long scripts automatically, and turns the result into a single WAV file for slides or a screen recording. If a chart changes, you can regenerate the narration for that section and replace just that clip in your editor.
+I’d use a walkthrough for the part everyone needs to hear. In a live program review meeting, I’d spend the time on the questions that vary by department. What might explain this pattern here? What context are we missing? What should we do next? Sending a walkthrough in advance gives everyone a common starting point for that conversation.
+
+I built **Narration Studio** as a free Mac tool to make those videos, slide presentations, and screen recordings easier to produce. I save a short sample of my voice, write the explanation in my own words, and generate a WAV for the editor. If I revise a chart or rethink a sentence, I can regenerate that bit of narration without recording the whole presentation again. I can also make English, Mandarin Chinese, and Japanese versions from the same saved voice sample. For longer videos or a series of tutorials, that means fewer takes and less time speaking into a microphone.
+
+## Watch the walkthrough
+
+This video also marks the debut of my first digital avatar. Narration Studio generates the voiceover, and I put the video together separately. [Watch the Narration Studio walkthrough on YouTube](https://youtu.be/7LcVNV4ceNU).
 
 ## Download and start Narration Studio
 
