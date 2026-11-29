@@ -38,4 +38,4 @@ This is a placeholder abstract for Article 2A-1. Replace this paragraph with a c
 
 > *Stay in the loop by following me on my [YouTube channel](https://www.youtube.com/@LinliSharesResearch) for accessible video summaries of these insights.*
 
-← Back to [Observation & Synthesis Column](/Synthesis/)
+← Back to [Professional Development and Business Analysis](/Synthesis/)

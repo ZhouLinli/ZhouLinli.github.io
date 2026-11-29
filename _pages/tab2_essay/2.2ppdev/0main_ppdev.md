@@ -45,4 +45,4 @@ A practical guide to generating English, Mandarin Chinese, and Japanese narratio
 
 > *Stay in the loop by following me on my [YouTube channel](https://www.youtube.com/@LinliSharesResearch) for accessible video summaries of these insights.*
 
-← Back to [Observation & Synthesis Column](/Synthesis/)
+← Back to [Professional Development and Business Analysis](/Synthesis/)
