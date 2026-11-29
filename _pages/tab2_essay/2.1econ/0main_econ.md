@@ -13,7 +13,7 @@
 #   3. Copy an article block below, paste at the bottom, update link + abstract.
 # =============================================================================
 layout: single
-title: "Economics & Behaviorial Studies"    # ← CHANGE THIS: subtab page heading
+title: "Economics & Business Intelligence"    # ← CHANGE THIS: subtab page heading
 permalink: /Synthesis/Economics/  # ← keep in sync with navigation.yml
 author_profile: true
 ---
@@ -38,4 +38,4 @@ This is a placeholder abstract for Article 2A-1. Replace this paragraph with a c
 
 > *Stay in the loop by following me on my [YouTube channel](https://www.youtube.com/@LinliSharesResearch) for accessible video summaries of these insights.*
 
-← Back to [Professional Development and Business Analysis](/Synthesis/)
+← Back to [Professional Development & Business Analysis](/Synthesis/)
