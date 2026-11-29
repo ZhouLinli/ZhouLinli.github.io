@@ -31,6 +31,12 @@ This is a placeholder abstract for Article 2B-1. Replace this paragraph with a c
 
 
 
+### [Turning Scripts Into My Own Voice With Local AI on a Mac](/posts/2026/11/local-ai-narration-on-mac/)
+
+A practical guide to generating English, Mandarin Chinese, and Japanese narration from a saved voice sample on an Apple Silicon Mac and editing the WAV in iMovie.
+
+---
+
 <!-- ADD MORE ARTICLES HERE — copy a block above and update the link + abstract -->
 
 <!-- ← Back to [Essayistic Synthesis Column](/Essay/) -->
