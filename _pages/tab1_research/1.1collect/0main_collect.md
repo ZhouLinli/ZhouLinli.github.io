@@ -58,4 +58,4 @@ Your 2–3 sentence abstract goes here.
 
 > *Stay in the loop by following me on my [YouTube channel](https://www.youtube.com/@LinliSharesResearch) for accessible video summaries of these insights.*
 
-← Back to [Research Skills and Analytics Methods](/Research/)
+← Back to [Research Skills & Analytics Methods](/Research/)
