@@ -2,7 +2,7 @@
 layout: single
 title: "Building a LinkedIn Data Pipeline for Alumni Outcomes"
 permalink: /Research/Data-Collection/linkedin-alumni-pipeline/
-#date: 2026-07-28
+date: 2026-07-28
 author_profile: true
 excerpt: "How to build a pragmatic, six-step Python pipeline using Apify to scrape LinkedIn for alumni employment and education data—bridging the gap when survey response rates fall short."
 ---
