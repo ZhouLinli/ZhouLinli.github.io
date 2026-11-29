@@ -56,7 +56,7 @@ main:
   # ---------------------------------------------------------------------------
   # TAB 1 — Change "Tab One" to your desired tab name (e.g. "Research")
   # ---------------------------------------------------------------------------
-  - title: "Research Skills and Analytics Methods"             # ← CHANGE THIS: tab label shown in nav bar
+  - title: "Research Skills & Analytics Methods"             # ← CHANGE THIS: tab label shown in nav bar
     url: /Research/                # ← CHANGE THIS: URL for the tab's main page
 
     # Subtabs shown on hover — delete this "children" block to hide the dropdown
@@ -74,12 +74,12 @@ main:
   # ---------------------------------------------------------------------------
   # TAB 2 — Change "Tab Two" to your desired tab name (e.g. "Teaching")
   # ---------------------------------------------------------------------------
-  - title: "Professional Development and Business Analysis"             # ← CHANGE THIS: tab label shown in nav bar
+  - title: "Professional Development & Business Analysis"             # ← CHANGE THIS: tab label shown in nav bar
     url: /Synthesis/               # ← CHANGE THIS: URL for the tab's main page
 
     # Subtabs shown on hover — delete this "children" block to hide the dropdown
     children:
-      - title: "Economics & Behaviorial Studies"    # ← CHANGE THIS: first subtab label
+      - title: "Economics & Business Intelligence"    # ← CHANGE THIS: first subtab label
         url: /Synthesis/Economics/        # ← CHANGE THIS: first subtab URL
 
       - title: "Professional & Personal Development"    # ← CHANGE THIS: second subtab label
