@@ -71,9 +71,3 @@ The [Narration Studio repository](https://github.com/ZhouLinli/narration-studio)
 - [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)
 - [MLX Audio](https://github.com/Neywa-Labs/mlx-audio)
 - [Apple's guide to importing media into iMovie](https://support.apple.com/guide/imovie/mov6fa10197d/mac)
-
-## You May Also Enjoy
-
-[Building a LinkedIn Data Pipeline for Alumni Outcomes](/Research/Data-Collection/linkedin-alumni-pipeline/)
-
-A practical Python workflow for collecting alumni outcomes when survey responses are sparse.
