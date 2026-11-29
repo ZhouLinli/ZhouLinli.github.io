@@ -34,4 +34,4 @@ Summarize your article here.
 
 ---
 
-← Back to [Economics & Behavioral Studies](/Essay/Economics/)
+← Back to [Economics & Business Intelligence](/Essay/Economics/)

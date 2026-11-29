@@ -42,4 +42,4 @@ This is a placeholder abstract for Article 1B-2. Replace this paragraph with a c
 
 > *Stay in the loop by following me on my [YouTube channel](https://www.youtube.com/@LinliSharesResearch) for accessible video summaries of these insights.*
 
-← Back to [Research Skills and Analytics Methods](/Research/)
+← Back to [Research Skills & Analytics Methods](/Research/)
