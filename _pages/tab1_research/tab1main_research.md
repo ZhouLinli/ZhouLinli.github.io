@@ -14,7 +14,7 @@
 #      update the [Subtab Name](/url/) link and the description paragraph.
 # =============================================================================
 layout: single
-title: "Research Skill Column"   # ← CHANGE THIS: page heading
+title: "Research Skills and Analytics Methods"   # ← CHANGE THIS: page heading
 permalink: /Research/            # ← keep in sync with navigation.yml url for Tab One
 author_profile: true
 ---
