@@ -14,7 +14,7 @@
 #      update the [Subtab Name](/url/) link and the description paragraph.
 # =============================================================================
 layout: single
-title: "Professional Development & Business Analysis"   # ← CHANGE THIS: page heading
+title: "Professional Development & Business Decisions"   # ← CHANGE THIS: page heading
 permalink: /Synthesis/                      # ← keep in sync with navigation.yml url for Tab Two
 author_profile: true
 ---
