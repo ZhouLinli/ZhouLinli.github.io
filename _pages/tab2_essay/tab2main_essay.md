@@ -14,7 +14,7 @@
 #      update the [Subtab Name](/url/) link and the description paragraph.
 # =============================================================================
 layout: single
-title: "Professional Development and Business Analysis"   # ← CHANGE THIS: page heading
+title: "Professional Development & Business Analysis"   # ← CHANGE THIS: page heading
 permalink: /Synthesis/                      # ← keep in sync with navigation.yml url for Tab Two
 author_profile: true
 ---
@@ -25,10 +25,10 @@ author_profile: true
      ========================================================================= -->
 
 <!-- ----------------------------------------------------------------
-     SUBTAB CARD 1 — Economics & Behavioral Studies
+     SUBTAB CARD 1 — Economics & Business Intelligence
      ---------------------------------------------------------------- -->
 
-## [Economics &amp; Behavioral Studies](/Synthesis/Economics/)
+## [Economics &amp; Business Intelligence](/Synthesis/Economics/)
 
 Exploring economic schools of thought — classical, Keynesian, behavioral, institutional — and their real-world applications. Includes summaries of behavioral economics frameworks (Kahneman, Thaler), decision-making under uncertainty, and how these lenses illuminate social phenomena such as equity versus growth, competition versus cooperation.
 
