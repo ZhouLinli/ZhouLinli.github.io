@@ -1,5 +1,42 @@
 {% include base_path %}
 
+{% comment %}Dated articles from the two content sections and the blog share one reading order.{% endcomment %}
+{% assign section = page.url | split: '/' | slice: 1 | first %}
+{% if section == 'Research' or section == 'Synthesis' or section == 'posts' %}
+  {% if page.date %}
+    {% assign current_date = page.date | date: '%s' | plus: 0 %}
+    {% assign now = 'now' | date: '%s' | plus: 0 %}
+    {% assign previous_date = 0 %}
+    {% assign previous_article = nil %}
+    {% assign articles = site.posts | concat: site.pages %}
+    {% for article in articles %}
+      {% assign article_section = article.url | split: '/' | slice: 1 | first %}
+      {% unless article_section == 'Research' or article_section == 'Synthesis' or article_section == 'posts' %}
+        {% continue %}
+      {% endunless %}
+      {% unless article.date and article.title and article.published != false %}
+        {% continue %}
+      {% endunless %}
+      {% assign article_title = article.title | downcase %}
+      {% if article_title contains 'placeholder' or article_title contains 'blog post number' or article_title == 'future blog post' %}
+        {% continue %}
+      {% endif %}
+      {% assign article_date = article.date | date: '%s' | plus: 0 %}
+      {% if article.url != page.url and article_date < current_date and article_date <= now and article_date > previous_date %}
+        {% assign previous_article = article %}
+        {% assign previous_date = article_date %}
+      {% endif %}
+    {% endfor %}
+    <nav class="pagination" aria-label="Article navigation">
+      {% if previous_article %}
+        <a href="{{ base_path }}{{ previous_article.url }}" class="pagination--pager" title="{{ previous_article.title | escape }}">Previous</a>
+      {% else %}
+        <span class="pagination--pager disabled">Previous</span>
+      {% endif %}
+      <a href="{{ base_path }}/" class="pagination--pager" title="Home">Next</a>
+    </nav>
+  {% endif %}
+{% else %}
 {% if page.previous or page.next %}
   <nav class="pagination">
     {% if page.previous %}
@@ -13,4 +50,5 @@
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% endif %}
   </nav>
+{% endif %}
 {% endif %}
