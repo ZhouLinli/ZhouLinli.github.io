@@ -1,4 +1,5 @@
 ---
+# Edit this post’s title, listing summary, and tags in the fields below. The filename follows YYYY-MM-DD-name.md. Keep the permalink to preserve shared links.
 title: "Turning Scripts Into My Own Voice With Local AI on a Mac"
 date: 2026-11-28
 permalink: /posts/2026/11/local-ai-narration-on-mac/

@@ -1,4 +1,5 @@
 ---
+# The visitor sitemap is generated from titled pages and published posts. Set sitemap_list: false on a page to omit it from this list.
 layout: archive
 title: Sitemap
 permalink: /sitemap/

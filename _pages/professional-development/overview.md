@@ -1,4 +1,5 @@
 ---
+# Edit the introduction to this section below. The menu label lives in _data/navigation.yml. /Synthesis/ is the existing public address.
 layout: archive
 title: "Professional Development & Business Decisions"
 permalink: /Synthesis/

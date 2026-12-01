@@ -1,3 +1,5 @@
+# Edit the top menu here. title is the visible label. url must match the page’s permalink.
+# Add submenu items under children. See the README for the page-to-file map.
 main:
   - title: Research Skills & Analytics Methods
     url: /Research/

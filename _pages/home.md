@@ -1,4 +1,5 @@
 ---
+# Edit the homepage heading with title and the bio and project links below. Change the sidebar profile in _config.yml. Keep permalink: / for the homepage.
 permalink: /
 title: "Linli Zhou: Empowering Decisions through Data Insights"
 excerpt: "About me"
