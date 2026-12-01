@@ -1,6 +1,7 @@
 # Parent labels open dropdowns. Each child URL points to a page or homepage detail.
 main:
   - title: Explore My Expertise
+    accent: expertise
     children:
       - title: Analytics Methods & Professional Practices
         url: /Research/Analytics-Methods/
@@ -13,6 +14,7 @@ main:
       - title: Strategic Planning & Business Intelligence
         url: /Synthesis/Economics/
   - title: Tools I Built
+    accent: tools
     children:
       - title: IssueCraft
         url: "/#issuecraft"

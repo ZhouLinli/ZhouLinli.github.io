@@ -11,4 +11,4 @@ permalink: /Synthesis/Development/
 {{ article.excerpt }}
 {% endfor %}
 
-[Back to Professional Development & Business Decisions]({{ '/Synthesis/' | relative_url }})
+[← Back to Analytics & BI Experience]({{ '/#research--analytics-experience' | relative_url }})

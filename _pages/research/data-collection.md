@@ -12,4 +12,4 @@ permalink: /Research/Data-Collection/
 {{ article.excerpt }}
 {% endfor %}
 
-[Back to Research Skills & Analytics Methods]({{ '/Research/' | relative_url }})
+[← Back to Analytics & BI Experience]({{ '/#research--analytics-experience' | relative_url }})
