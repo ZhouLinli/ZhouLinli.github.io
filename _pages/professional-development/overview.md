@@ -3,10 +3,18 @@
 layout: archive
 title: "Professional Development & Business Decisions"
 permalink: /Synthesis/
-redirect_from:
-  - /Synthesis/Economics/
 ---
 
-## [Professional & Personal Development]({{ '/Synthesis/Development/' | relative_url }})
+## [Economics &amp; Business Intelligence](/Synthesis/Economics/)
 
-Practical tools and reflections on how analysts communicate their work and develop their skills.
+Exploring economic schools of thought — classical, Keynesian, behavioral, institutional — and their real-world applications. Includes summaries of behavioral economics frameworks (Kahneman, Thaler), decision-making under uncertainty, and how these lenses illuminate social phenomena such as equity versus growth, competition versus cooperation.
+
+---
+
+
+
+## [Professional &amp; Personal Development](/Synthesis/Development/)
+
+A space for synthesizing diverse wisdom — from ancient philosophies to modern psychological research — into actionable perspectives on personal and professional growth. This column bridges deep self-reflection with practical career strategies, covering core human development principles alongside real-world insights on institutional marketing, professional relationship management, dynamic communication strategies, and the art of personal branding.
+
+---

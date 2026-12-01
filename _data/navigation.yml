@@ -6,8 +6,14 @@ main:
     children:
       - title: Data Collection
         url: /Research/Data-Collection/
+      - title: Data Visualization
+        url: /Research/Data-Visualization/
+      - title: Analytics Methods
+        url: /Research/Analytics-Methods/
   - title: Professional Development & Business Decisions
     url: /Synthesis/
     children:
+      - title: Economics & Business Intelligence
+        url: /Synthesis/Economics/
       - title: Professional & Personal Development
         url: /Synthesis/Development/

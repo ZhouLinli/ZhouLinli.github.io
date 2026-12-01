@@ -23,8 +23,11 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | Homepage | `/` | [`_pages/home.md`](_pages/home.md) |
 | Research Skills & Analytics Methods | `/Research/` | [`_pages/research/overview.md`](_pages/research/overview.md) |
 | Data Collection | `/Research/Data-Collection/` | [`_pages/research/data-collection.md`](_pages/research/data-collection.md) |
+| Data Visualization | `/Research/Data-Visualization/` | [`_pages/research/data-visualization.md`](_pages/research/data-visualization.md) |
+| Analytics Methods | `/Research/Analytics-Methods/` | [`_pages/research/analytics-methods.md`](_pages/research/analytics-methods.md) |
 | LinkedIn alumni pipeline article | `/Research/Data-Collection/linkedin-alumni-pipeline/` | [`_pages/research/articles/linkedin-alumni-pipeline.md`](_pages/research/articles/linkedin-alumni-pipeline.md) |
 | Professional Development & Business Decisions | `/Synthesis/` | [`_pages/professional-development/overview.md`](_pages/professional-development/overview.md) |
+| Economics & Business Intelligence | `/Synthesis/Economics/` | [`_pages/professional-development/economics-and-bi.md`](_pages/professional-development/economics-and-bi.md) |
 | Professional & Personal Development | `/Synthesis/Development/` | [`_pages/professional-development/article-list.md`](_pages/professional-development/article-list.md) |
 | Narration Studio article | `/posts/2026/11/local-ai-narration-on-mac/` | [`_posts/2026-11-28-local-ai-narration-on-mac.md`](_posts/2026-11-28-local-ai-narration-on-mac.md) |
 | Sitemap, tag index, and missing-page message | `/sitemap/`, `/tags/`, `/404.html` | [`_pages/site-utilities/`](_pages/site-utilities/) |
