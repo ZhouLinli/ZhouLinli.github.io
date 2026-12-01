@@ -11,7 +11,7 @@ redirect_from:
 
 <div class="home-bio" markdown="1">
 
-**Institutional research.** Linli Zhou is an Institutional Research (IR) Analyst at Lasell University and holds a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her work spans statistical modeling, data visualization, data management, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
+**Institutional research.** Linli Zhou is an Institutional Research (IR) Analyst at Lasell University and holds a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her work spans **statistical modeling**, **data visualization**, **data management**, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
 
 **Open-source tools.** Linli builds tools for work she’s done herself, from assembling an association magazine to recording walkthroughs for reports and presentations.
 
@@ -37,7 +37,7 @@ I collect and manage data, build statistical models, and evaluate programs to he
 <summary><span class="home-disclosure__label">Data Collection <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Surveys, Focus Groups &amp; Web Scraping</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-I design surveys and focus groups with campus partners to understand student needs and identify where services can improve. I also collect data from public websites for peer benchmarking, organizing it into a consistent format so institutions can be compared.
+I design **surveys and focus groups** with campus partners to understand student needs and identify where services can improve. I also collect data from public websites for peer benchmarking, organizing it into a consistent format so institutions can be compared.
 
 </div>
 </details>
@@ -46,7 +46,7 @@ I design surveys and focus groups with campus partners to understand student nee
 <summary><span class="home-disclosure__label">Data Management <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">SQL, Visualization &amp; Dashboards</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-I use SQL to prepare institutional data for reporting and R and Python to automate recurring checks. I build visualizations and dashboards that help campus partners track enrollment, retention, and course outcomes and investigate changes over time.
+I use **SQL to prepare institutional data for reporting** and R and Python to automate recurring checks. I build **visualizations and dashboards** that help campus partners track enrollment, retention, and course outcomes and investigate changes over time.
 
 </div>
 </details>
@@ -55,7 +55,7 @@ I use SQL to prepare institutional data for reporting and R and Python to automa
 <summary><span class="home-disclosure__label">Statistical Modeling <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Regression &amp; Population Inference</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-I use regression models and historical data to study enrollment, retention, and graduation and help leaders interpret changes in key metrics, including for federal reporting and Board of Trustees reviews. When working with survey data, I check who responded, who may be underrepresented, and how much uncertainty to report when drawing conclusions about the broader student population.
+I use **regression models** and historical data to study enrollment, retention, and graduation and help leaders interpret changes in key metrics, including for federal reporting and Board of Trustees reviews. When working with survey data, I check who responded, **who may be underrepresented**, and how much uncertainty to report when drawing conclusions about the broader student population.
 
 </div>
 </details>
@@ -64,7 +64,7 @@ I use regression models and historical data to study enrollment, retention, and 
 <summary><span class="home-disclosure__label"><span id="strategic-planning-and-business-intelligence"></span>Impact Measurement <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">A/B Testing &amp; Program Evaluation</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-I evaluate student success programs by comparing outcomes for students who receive an intervention with those for a comparison group. I use student success measures such as course completion and retention to assess how an intervention is working. I also use peer benchmarks and program reviews to help teams decide where to refine services or direct resources.
+I evaluate student success programs by comparing outcomes for students who receive an intervention with those for a comparison group. I use student success measures such as **course completion and retention** to assess how an intervention is working. I also use peer benchmarks and program reviews to help teams decide where to refine services or direct resources.
 
 </div>
 </details>
