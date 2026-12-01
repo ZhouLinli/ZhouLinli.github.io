@@ -23,7 +23,7 @@ Click **Code → Download ZIP**, unzip it, and open the extracted folder in your
 
 - [ ] In `_config.yml`, replace `title`, `name`, and `description`. Set `url` to `https://YOUR-USERNAME.github.io` and `repository` to `YOUR-USERNAME/YOUR-USERNAME.github.io`. Leave `baseurl: ""` for this walkthrough.
 - [ ] In the same file, replace the `author:` fields for the sidebar. Remove contact fields you do not want to publish. Put your headshot in `images/` and set `author.avatar` to its exact filename.
-- [ ] In `_pages/home.md`, replace the page title, excerpt, bio, experience, and links under **Explore my work**. Keep `permalink: /` for the homepage.
+- [ ] In `_pages/home.md`, replace the page title, excerpt, bio, and experience. Keep `permalink: /` for the homepage.
 - [ ] In `_data/navigation.yml`, change the labels and destinations. Match each menu URL to its page’s `permalink`.
 - [ ] In `_pages/expertise.md`, replace the introduction and external articles. In `_pages/code-and-presentations.md`, replace the resource links. In `_pages/tools.md`, replace the example tools. Review the older research and professional development pages too.
 - [ ] Replace or remove the example articles and any sample images you no longer use. Check for links to anything you remove. Keep the theme attribution and [LICENSE](LICENSE).

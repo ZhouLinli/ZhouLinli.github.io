@@ -9,7 +9,7 @@
 
           <!-- Keep the home link first so it stays visible on small screens. -->
           <li class="masthead__menu-item masthead__menu-item--lg">
-            <a class="masthead-link" href="{{ base_path }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+            <a class="masthead-link masthead-link--brand" href="{{ base_path }}/"{% if page.url == "/" %} aria-current="page"{% endif %} aria-label="{{ site.name | escape }} — Home">{{ site.name | escape }}</a>
           </li>
 
           <!-- ============================================================

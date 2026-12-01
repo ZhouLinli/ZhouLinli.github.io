@@ -63,31 +63,6 @@
     gap: 0.5rem 0.75rem;
   }
 
-  a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.45em;
-    min-height: 2.75rem;
-    padding: 0.45rem 0.85rem;
-    border: 1px solid #cbd7e4;
-    border-radius: 0.45rem;
-    background-color: #fff;
-    color: $brand-blue;
-    font: inherit;
-    font-weight: 600;
-    text-decoration: none;
-
-    &:hover {
-      background-color: $brand-blue-surface;
-    }
-
-    &:focus-visible {
-      outline: 2px solid $brand-blue;
-      outline-offset: 3px;
-    }
-  }
-
   .page__footer-subscribe {
     border-color: #bd1522;
     background-color: #bd1522;
@@ -98,4 +73,36 @@
       background-color: #9f1120;
     }
   }
+}
+
+.page__footer-contact a,
+.page__footer-home a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid #cbd7e4;
+  border-radius: 0.45rem;
+  background-color: #fff;
+  color: $brand-blue;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    background-color: $brand-blue-surface;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $brand-blue;
+    outline-offset: 3px;
+  }
+}
+
+.page__footer-home {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
 }

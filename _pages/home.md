@@ -1,7 +1,7 @@
 ---
-# Edit the homepage heading with title and the bio, Tools I Built section, and project links below. Change the sidebar profile in _config.yml. Keep permalink: / for the homepage.
+# Edit the homepage heading with title and update the bio and experience below. Change the sidebar profile in _config.yml. Keep permalink: / for the homepage.
 permalink: /
-title: "Linli Zhou: Empowering Decisions through Data Insights"
+title: "Analytics for Planning & Decision-Making"
 excerpt: "About me"
 author_profile: true
 redirect_from:
@@ -58,17 +58,6 @@ I use **SQL to prepare institutional data for reporting** and R and Python to au
 </div>
 </details>
 
----
-
-## Explore my work
-
-<div class="home-work-links" markdown="1">
-
-[**Code & Presentations**]({{ '/code-and-presentations/' | relative_url }}) — Code samples, research projects, and presentations.
-
-[**Tools I Built**]({{ '/tools/' | relative_url }}) — IssueCraft and Narration Studio.
-
-</div>
 
 <!--**|Topics|Methodology|-->
 <!--**|--------|------|-->
