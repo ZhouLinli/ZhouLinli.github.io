@@ -9,13 +9,20 @@ redirect_from:
   - /about.html
 ---
 
-Linli Zhou is an Institutional Research (IR) Analyst at Lasell University, holding a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her expertise spans statistical modeling, data visualization, data management, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
+<div class="home-bio" markdown="1">
 
-Linli is also an open-source tool developer. She builds tools for work she’s done herself, from assembling an association magazine to recording walkthroughs for reports and presentations.
+**Institutional research.** Linli Zhou is an Institutional Research (IR) Analyst at Lasell University and holds a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her work spans statistical modeling, data visualization, data management, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
 
-Driven by a deep passion for data research, Linli eagerly explores innovative ways to automate data reporting with accessible data visualizations, and integrate cutting-edge data modeling techniques into analytics. Her ultimate goal is to empower higher education leaders and campus partners to support student success more effectively.
+**Open-source tools.** Linli builds tools for work she’s done herself, from assembling an association magazine to recording walkthroughs for reports and presentations.
 
-Beyond her role as a skilled and passionate researcher, Linli is also an educator adept at teaching and sharing research methodology. She leads professional development initiatives for the IR community, and was honored with [the inaugural "Rising Star Award"](https://www.airweb.org/resources/awards-scholarships/awards/Rising-Star) from the Association of Institutional Research (AIR) in 2024. 
+**Reporting and student success.** Linli explores ways to automate reporting, make data visualizations more accessible, and incorporate new modeling techniques into analytics. She does this work to help higher education leaders and campus partners support student success.
+
+**Teaching and professional development.** Linli teaches and shares research methods and leads professional development initiatives for the institutional research community.
+
+</div>
+
+{: .home-award}
+🌟 **[AIR Rising Star Award, 2024](https://www.airweb.org/resources/awards-scholarships/awards/Rising-Star)** · Inaugural award from the Association for Institutional Research.
 
 <!--- serving as the elected Member-at-Large for the Overseas Chinese Association of Institutional Research (OCAIR) and on the conference planning committee for the North East Association of Institutional Research (NEAIR) -->
 
@@ -30,9 +37,9 @@ My work in institutional research spans survey design, statistical analysis, and
 <summary>Analytics Methods &amp; Professional Practices</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have developed data models to strengthen student success programs across academic, social, and career outcomes.
+I’ve developed data models to help strengthen student success programs across academic, social, and career outcomes. The questions I work on include how institutions enroll students, support their progress, and help them graduate.
 
-I have conducted historical analyses and built regression models to support federal reporting and the Board of Trustees’ overview of key performance indicators. That work covers admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes. I use these analyses to support decisions about enrollment, retention, and graduation.
+For federal reporting and the Board of Trustees’ review of key performance indicators, I’ve conducted historical analyses and built regression models. That work covers admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes. I use the findings to inform decisions about enrollment, retention, and graduation.
 
 </div>
 </details>
@@ -41,9 +48,9 @@ I have conducted historical analyses and built regression models to support fede
 <summary>Data Management and Visualization</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have implemented data quality practices to keep institutional data clean and consistent. I have used SQL, R, and Python to make these workflows more efficient and repeatable.
+I start by putting practices in place to keep institutional data clean and consistent. Using SQL, R, and Python, I’ve made these workflows more efficient and repeatable.
 
-I have presented the resulting data through visualizations so colleagues can see and interpret the findings.
+Once the data are ready, I turn the results into visualizations. That gives colleagues a way to see the findings and interpret them in the context of their work.
 
 </div>
 </details>
@@ -52,9 +59,9 @@ I have presented the resulting data through visualizations so colleagues can see
 <summary>Survey and Mixed-Methods Research</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have worked with campus offices and service providers to design surveys and focus groups around the questions they need to answer.
+When a campus office or service provider has a question, I work with them to decide what we need to learn and design surveys and focus groups around it.
 
-I have used that work to assess student needs, evaluate interventions and high-impact practices, and identify where services can improve.
+I’ve used that research to assess student needs, evaluate interventions and high-impact practices, and identify where campus services can improve.
 
 </div>
 </details>
@@ -63,9 +70,9 @@ I have used that work to assess student needs, evaluate interventions and high-i
 <summary>Program Assessment and Evaluation</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have evaluated policies such as financial aid strategies and reviewed programs at multiple levels, including students, faculty, courses, and services.
+My evaluation work has included reviewing financial aid strategies and assessing programs at several levels, from students and faculty to courses and services.
 
-I have used those reviews to inform resource allocation, budgeting, and planning.
+I bring those reviews into discussions about resource allocation, budgeting, and planning. The findings give teams a basis for deciding where to direct resources and what to prioritize.
 
 </div>
 </details>
@@ -74,9 +81,9 @@ I have used those reviews to inform resource allocation, budgeting, and planning
 <summary>Strategic Planning &amp; Business Intelligence</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have used market research and peer benchmarking to identify performance gaps, track institutional trends, and help leaders set planning priorities. I have compared peer institutions’ trends and outcomes using the National Center for Education Statistics, IPEDS, NSSE, the National Student Clearinghouse, and web-scraped data.
+I use market research and peer benchmarking to identify performance gaps, track trends, and help leaders set planning priorities. To compare peer institutions’ trends and outcomes, I’ve drawn on the National Center for Education Statistics, IPEDS, NSSE, the National Student Clearinghouse, and web-scraped data.
 
-I have analyzed faculty workload and performance, studied student flows, and supported planning decisions about which programs to launch or discontinue.
+Within the institution, I’ve analyzed faculty workload and performance and studied how students move through programs. This work has helped inform decisions about which programs to launch or discontinue.
 
 </div>
 </details>
