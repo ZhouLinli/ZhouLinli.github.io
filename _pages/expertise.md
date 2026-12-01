@@ -20,11 +20,19 @@ I share how I collect and analyze data, build tools, and communicate findings th
 {% for entry in sorted_articles %}
 {% assign article_index = entry | split: ':' | last | plus: 0 %}
 {% assign article = articles[article_index] %}
-### [{{ article.title }}]({{ article.url | relative_url }})
-
-{% if article.expertise_topic %}**{{ article.expertise_topic }}**{% endif %}
+<details class="expertise-article">
+<summary>
+  <span class="expertise-article__title">{{ article.title | escape }}</span>
+  {% if article.expertise_topic %}<span class="expertise-topic expertise-topic--{{ article.expertise_topic | slugify }}">{{ article.expertise_topic | escape }}</span>{% endif %}
+</summary>
+<div class="expertise-article__body" markdown="1">
 
 {{ article.excerpt | strip_html }}
+
+[Read the article]({{ article.url | relative_url }}){: aria-label="Read {{ article.title | escape }}"}
+
+</div>
+</details>
 
 {% endfor %}
 
