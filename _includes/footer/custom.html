@@ -1,3 +1,7 @@
-<!-- start custom footer snippets -->
-<a href="/sitemap/">Sitemap</a>
-<!-- end custom footer snippets -->
+{% if site.author.youtube %}
+  <p>
+    <a href="https://www.youtube.com/{{ site.author.youtube | escape }}">
+      <i class="fab fa-youtube" aria-hidden="true"></i> Follow Linli Shares Research on YouTube
+    </a>
+  </p>
+{% endif %}
