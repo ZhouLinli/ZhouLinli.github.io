@@ -121,8 +121,10 @@
   font-size: $type-size-5;
 }
 
-.author__bio {
+.sidebar .author__bio {
   margin: 0;
+  color: $brand-blue;
+  font-weight: 600;
 
   @include breakpoint($large) {
     margin-top: 10px;
