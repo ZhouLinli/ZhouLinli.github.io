@@ -71,7 +71,7 @@
   .dropdown-menu {
     position: absolute;
     top: 100%;
-    right: 0;
+    inset-inline-end: 0;
     margin: 0;
     padding: 0.25rem 0;
     min-width: 180px;
@@ -125,6 +125,37 @@
 
   .dropdown-description {
     color: #4b5663;
+  }
+}
+
+.greedy-nav .hidden-links .dropdown-description {
+  display: block;
+  margin-top: 0.15em;
+
+  > span {
+    display: none;
+  }
+}
+
+@media (max-width: 1099px) {
+  // Anchor the compact panel to the navigation bar so it stays inside the viewport.
+  .greedy-nav .visible-links > .masthead__menu-item > .has-dropdown {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .greedy-nav .hidden-links {
+    width: 100%;
+  }
+
+  .greedy-nav .visible-links .dropdown-description {
+    display: block;
+    margin-top: 0.15em;
+
+    > span {
+      display: none;
+    }
   }
 }
 
@@ -199,6 +230,11 @@
 @media (min-width: 1100px) {
   .greedy-nav .visible-links {
     margin-inline: auto;
+
+    .dropdown-menu {
+      inset-inline-start: 0;
+      inset-inline-end: auto;
+    }
   }
 
   .greedy-nav .visible-links > .masthead__menu-item--lg {
