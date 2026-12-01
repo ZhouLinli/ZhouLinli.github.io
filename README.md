@@ -8,6 +8,7 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | --- | --- |
 | Change the browser title, search description, or public site address | [`_config.yml`](_config.yml) → `title`, `description`, `url`, and `repository` |
 | Change the homepage heading, bio, or project links | [`_pages/home.md`](_pages/home.md) → `title` at the top and Markdown below |
+| Add or update a tool on the homepage | [`_pages/home.md`](_pages/home.md) → edit the **Tools I Built** section. For a new tool, copy one card and replace its title, description, and links. Update the **Tools I Built** submenu in [`_data/navigation.yml`](_data/navigation.yml) to point to the new card heading. |
 | Change the sidebar name, role, email, or social links | [`_config.yml`](_config.yml) → the `author:` block |
 | Replace the headshot | Add your file to [`images/`](images/) and set `author.avatar` in [`_config.yml`](_config.yml) to its filename |
 | Rename, reorder, or add a menu item | [`_data/navigation.yml`](_data/navigation.yml) → set `title` and `url`; use `children` for a dropdown |
@@ -22,8 +23,11 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | Homepage | `/` | [`_pages/home.md`](_pages/home.md) |
 | Research Skills & Analytics Methods | `/Research/` | [`_pages/research/overview.md`](_pages/research/overview.md) |
 | Data Collection | `/Research/Data-Collection/` | [`_pages/research/data-collection.md`](_pages/research/data-collection.md) |
+| Data Visualization | `/Research/Data-Visualization/` | [`_pages/research/data-visualization.md`](_pages/research/data-visualization.md) |
+| Analytics Methods | `/Research/Analytics-Methods/` | [`_pages/research/analytics-methods.md`](_pages/research/analytics-methods.md) |
 | LinkedIn alumni pipeline article | `/Research/Data-Collection/linkedin-alumni-pipeline/` | [`_pages/research/articles/linkedin-alumni-pipeline.md`](_pages/research/articles/linkedin-alumni-pipeline.md) |
 | Professional Development & Business Decisions | `/Synthesis/` | [`_pages/professional-development/overview.md`](_pages/professional-development/overview.md) |
+| Economics & Business Intelligence | `/Synthesis/Economics/` | [`_pages/professional-development/economics-and-bi.md`](_pages/professional-development/economics-and-bi.md) |
 | Professional & Personal Development | `/Synthesis/Development/` | [`_pages/professional-development/article-list.md`](_pages/professional-development/article-list.md) |
 | Narration Studio article | `/posts/2026/11/local-ai-narration-on-mac/` | [`_posts/2026-11-28-local-ai-narration-on-mac.md`](_posts/2026-11-28-local-ai-narration-on-mac.md) |
 | Sitemap, tag index, and missing-page message | `/sitemap/`, `/tags/`, `/404.html` | [`_pages/site-utilities/`](_pages/site-utilities/) |

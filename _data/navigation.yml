@@ -1,4 +1,4 @@
-# Edit the top menu here. title is the visible label. url must match the page’s permalink.
+# Edit the top menu here. title is the visible label. url points to the page permalink or a heading anchor.
 # Add submenu items under children. See the README for the page-to-file map.
 main:
   - title: Research Skills & Analytics Methods
@@ -6,8 +6,21 @@ main:
     children:
       - title: Data Collection
         url: /Research/Data-Collection/
+      - title: Data Visualization
+        url: /Research/Data-Visualization/
+      - title: Analytics Methods
+        url: /Research/Analytics-Methods/
   - title: Professional Development & Business Decisions
     url: /Synthesis/
     children:
+      - title: Economics & Business Intelligence
+        url: /Synthesis/Economics/
       - title: Professional & Personal Development
         url: /Synthesis/Development/
+  - title: Tools I Built
+    url: "/#tools-i-built"
+    children:
+      - title: IssueCraft
+        url: "/#issuecraft"
+      - title: Narration Studio
+        url: "/#narration-studio"
