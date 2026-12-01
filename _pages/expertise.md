@@ -3,6 +3,11 @@ layout: single
 title: Explore My Expertise
 permalink: /Expertise/
 author_profile: false
+external_articles:
+  - title: "LLM-based AI for IR: Approaches and Strategies"
+    date: "2025-06-06"
+    expertise_topic: "eAIR Featured Article"
+    external_url: "https://www.airweb.org/article/2025/06/06/llm-based-ai-for-ir--approaches-and-strategies"
 ---
 
 I share how I collect and analyze data, build tools, and communicate findings through articles, code samples, and presentations.
@@ -10,8 +15,8 @@ I share how I collect and analyze data, build tools, and communicate findings th
 ## Articles
 
 {% assign research_articles = site.pages | where_exp: 'article', 'article.article_section != nil' %}
-{% assign articles = site.posts | concat: research_articles %}
-{% comment %}Posts and standalone pages expose different date types. Sort their ISO dates as text.{% endcomment %}
+{% assign articles = site.posts | concat: research_articles | concat: page.external_articles %}
+{% comment %}Article entries expose different date types. Sort their ISO dates as text.{% endcomment %}
 {%- capture article_order -%}
   {%- for article in articles -%}
     {{- article.date | date: '%Y-%m-%dT%H:%M:%S' -}}:{{- forloop.index0 -}}|
@@ -28,9 +33,13 @@ I share how I collect and analyze data, build tools, and communicate findings th
 </summary>
 <div class="expertise-article__body" markdown="1">
 
+{% if article.external_url %}
+[Read on AIR]({{ article.external_url }}){: aria-label="Read {{ article.title | escape }} on AIR"}
+{% else %}
 {{ article.excerpt | strip_html }}
 
 [Read the article]({{ article.url | relative_url }}){: aria-label="Read {{ article.title | escape }}"}
+{% endif %}
 
 </div>
 </details>
