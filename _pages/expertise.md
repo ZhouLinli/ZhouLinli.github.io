@@ -1,6 +1,7 @@
 ---
 layout: single
-title: Explore My Expertise
+title: "Research & Writing"
+compact_title: true
 permalink: /Expertise/
 author_profile: true
 external_articles:
@@ -10,9 +11,8 @@ external_articles:
     external_url: "https://www.airweb.org/article/2025/06/06/llm-based-ai-for-ir--approaches-and-strategies"
 ---
 
-I share how I collect and analyze data, build tools, and communicate findings through articles, code samples, and presentations.
-
-## Articles
+I write about analytics, institutional research, and how to communicate findings.
+{: #articles}
 
 {% assign research_articles = site.pages | where_exp: 'article', 'article.article_section != nil' %}
 {% assign articles = site.posts | concat: research_articles | concat: page.external_articles %}
