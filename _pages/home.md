@@ -19,6 +19,10 @@ Beyond her role as a skilled and passionate researcher, Linli is also an educato
 
 <!--- serving as the elected Member-at-Large for the Overseas Chinese Association of Institutional Research (OCAIR) and on the conference planning committee for the North East Association of Institutional Research (NEAIR) -->
 
+---
+
+## Research & Analytics Experience
+
 Linli's recent portfolio showcases a wide array of accomplishments, including:
 
 {: .home-experience}
@@ -36,6 +40,11 @@ Linli's recent portfolio showcases a wide array of accomplishments, including:
 <!--- **Federal Reporting and Board of Trustees' Overview KPIs:** Conducting historical analysis and regression modeling for student admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes.-->
   
 - **Strategic Planning**: Identifying opportunities for institutional effectiveness and policy enhancement through market research. This includes comparing trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
+
+{: .home-projects}
+### Please visit a repository of Linli's [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for more information.
+
+---
 
 ## Tools I Built
 
@@ -56,9 +65,6 @@ I built Narration Studio to record walkthroughs without rerecording the whole sc
 [Read the Narration Studio walkthrough]({{ '/posts/2026/11/local-ai-narration-on-mac/' | relative_url }}) · [View Narration Studio on GitHub](https://github.com/ZhouLinli/narration-studio)
 </div>
 </div>
-
-{: .home-projects}
-### Please visit a repository of Linli's [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for more information.
 
 <!--**|Topics|Methodology|-->
 <!--**|--------|------|-->
