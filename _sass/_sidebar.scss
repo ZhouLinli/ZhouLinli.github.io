@@ -14,7 +14,7 @@
   margin-bottom: 1em;
 
   @include breakpoint($large) {
-    @include span(2 of 12);
+    @include span(2.75 of 12);
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
             transition: opacity 0.2s ease-in-out;
@@ -26,6 +26,7 @@
 
 
   @include breakpoint($x-large) {
+    @include span(2 of 12);
     padding-right: 0;
   }
 
@@ -124,7 +125,9 @@
 .sidebar .author__bio {
   margin: 0;
   color: $brand-blue;
+  font-size: 0.9em;
   font-weight: 600;
+  line-height: 1.35;
 
   @include breakpoint($large) {
     margin-top: 10px;
@@ -252,6 +255,32 @@
 
     &:hover {
       text-decoration: underline;
+    }
+  }
+}
+
+.author__bio-line {
+  display: block;
+}
+
+@media (max-width: 440px) {
+  .author__content {
+    padding-right: 0;
+  }
+
+  .author__urls-wrapper {
+    display: block;
+    width: fit-content;
+    margin-top: 0.65rem;
+  }
+
+  .author__urls {
+    right: auto;
+    left: 0;
+
+    &:before,
+    &:after {
+      left: 1rem;
     }
   }
 }
