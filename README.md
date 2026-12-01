@@ -1,4 +1,8 @@
-# Build a free personal website with GitHub Pages
+# Portfolio Launchpad — Build a Free Personal Website with GitHub Pages
+
+**[Watch the step-by-step demo](https://youtu.be/7_xKR3H7poo)**
+
+Follow along to download the template, make it yours, publish your site, and add your first article.
 
 This repository contains [Linli Zhou’s personal website](https://zhoulinli.github.io/). Download it, replace the bio, photo, links, and articles with your own, and publish your copy for free from a public GitHub repository.
 
