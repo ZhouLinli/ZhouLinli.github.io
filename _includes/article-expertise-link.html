@@ -1,0 +1,5 @@
+{% if page.collection == 'posts' or page.article_section %}
+  <nav class="pagination" aria-label="Article navigation">
+    <a href="{{ '/Expertise/' | relative_url }}" class="pagination--pager">← Back to Expertise</a>
+  </nav>
+{% endif %}

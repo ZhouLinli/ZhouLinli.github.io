@@ -56,7 +56,7 @@
                    Tab WITHOUT subtabs → plain link, no dropdown
                    -------------------------------------------------------- -->
               <li class="masthead__menu-item">
-                <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
+                <a{% if link.accent %} class="masthead-link--{{ link.accent }}"{% endif %} href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
               </li>
 
             {% endif %}

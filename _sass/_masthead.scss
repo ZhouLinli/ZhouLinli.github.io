@@ -172,7 +172,8 @@
   content: none;
 }
 
-.greedy-nav .has-dropdown > .dropdown-trigger {
+.greedy-nav .masthead__menu-item > .dropdown-trigger,
+.greedy-nav .masthead__menu-item > .masthead-link--expertise {
   margin: 0.2rem 0.35rem;
   padding: 0.45rem 0.7rem;
   border-radius: 0.45rem;
@@ -184,7 +185,7 @@
   }
 }
 
-.greedy-nav .has-dropdown > .dropdown-trigger--expertise {
+.greedy-nav .masthead__menu-item > .masthead-link--expertise {
   color: #174a84;
   background: #e7f0fc;
 }

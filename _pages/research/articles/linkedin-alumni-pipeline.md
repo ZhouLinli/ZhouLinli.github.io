@@ -2,6 +2,7 @@
 # Edit this article’s title and preview with title and excerpt. Its article_section places it in Data Collection. Keep the permalink when moving the file.
 layout: single
 article_section: data-collection
+expertise_topic: Data Collection
 mermaid: true
 title: "Building a LinkedIn Data Pipeline for Alumni Outcomes"
 permalink: /Research/Data-Collection/linkedin-alumni-pipeline/
@@ -415,7 +416,3 @@ The survey isn't dead. But it's no longer the only game in town. For every insti
 ---
 
 > *If this kind of practical, experience-driven breakdown was useful, there is more where that came from -- check my [YouTube](https://www.youtube.com/@LinliSharesResearch) for more.*
-
----
-
-← Back to [Data Collection](/Research/Data-Collection/)

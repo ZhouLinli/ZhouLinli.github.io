@@ -21,6 +21,7 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | Page | Public path | Source |
 | --- | --- | --- |
 | Homepage | `/` | [`_pages/home.md`](_pages/home.md) |
+| Expertise articles and resources | `/Expertise/` | [`_pages/expertise.md`](_pages/expertise.md) |
 | Research overview (legacy address) | `/Research/` | [`_pages/research/overview.md`](_pages/research/overview.md) |
 | Data Collection | `/Research/Data-Collection/` | [`_pages/research/data-collection.md`](_pages/research/data-collection.md) |
 | Data Visualization | `/Research/Data-Visualization/` | [`_pages/research/data-visualization.md`](_pages/research/data-visualization.md) |
@@ -60,26 +61,33 @@ On GitHub, open **Settings → Pages**. Under **Build and deployment**, choose *
 
 ## Add or update content
 
-### Add a professional development post
+### Publish a new blog article
 
-Create `_posts/2025-01-15-my-first-article.md`. Put the following YAML block first and write the article underneath in Markdown. Use your own publication date and keep the filename date consistent with it.
+1. Copy [the Narration Studio post](_posts/2026-11-28-local-ai-narration-on-mac.md) into `_posts/`. Name it `YYYY-MM-DD-short-title.md` using the intended publication date and a recognizable, lowercase slug.
+2. Replace the front matter at the top of the copy. Update the **title**, **date**, **permalink**, **excerpt**, and optional **expertise_topic**. Update or remove copied **tags**, **mermaid**, **math**, and other settings that do not apply to the new article.
+3. Replace the Markdown body. Put new images under `images/`, add descriptive alt text, and check that in-article links and any image paths work.
+4. Preview the site using the commands below. Open `/Expertise/`, check the new entry and its summary, open the article, and verify **← Back to Expertise** returns to the list. Posts with a future publication date are held until that date.
+5. Commit the Markdown and any new images, push the branch, and open the pull request. After merging, check the GitHub Pages deployment and open the live article.
+
+Example front matter:
 
 ```yaml
 ---
-title: "My first article"
+title: "How I check survey response patterns"
 date: 2025-01-15
-permalink: /posts/my-first-article/
-excerpt: "One sentence about what readers will learn."
+permalink: /posts/check-survey-response-patterns/
+excerpt: "How I compare response patterns and decide what to investigate next."
+expertise_topic: Survey Research
 tags:
-  - Portfolio
+  - Surveys
 ---
 ```
 
-Published posts appear automatically on the Development article list and in the sitemap. Tags link to the tag index. Use a past or current publication date for a post you want to publish now.
+Use the same date in the filename and front matter. The permalink must be unique. Keep it when editing a published article so shared URLs continue to work. The Expertise page lists published posts newest first and reads the title, excerpt, and optional topic directly from each article. The shared article layout adds the return link. Leave the homepage, navigation YAML, Expertise list, and sitemap alone for an ordinary new post.
 
-### Add a Data Collection research article
+### Publish a research article with a Data Collection permalink
 
-Copy [the research article](_pages/research/articles/linkedin-alumni-pipeline.md) into a new Markdown file in `_pages/research/articles/`. Replace its title, date, excerpt, and body. Set a unique permalink such as `/Research/Data-Collection/my-research-article/`. Keep `article_section: data-collection` so the Data Collection page lists it automatically, newest first. Set `mermaid: true` or `math: true` in the article’s YAML only when it uses those features.
+Copy [the alumni pipeline article](_pages/research/articles/linkedin-alumni-pipeline.md) into `_pages/research/articles/`. Follow the same checklist above, but choose a unique permalink such as `/Research/Data-Collection/my-research-article/` and keep `article_section: data-collection`. That field adds the entry to both Expertise and Data Collection. A new article should live in one of these two locations so it appears only once in Expertise.
 
 ### Add a page to the menu
 
@@ -89,12 +97,12 @@ For a dropdown, give the parent a label and put URLs on the child items. A homep
 
 ```yaml
 main:
-  - title: Explore My Expertise
+  - title: "📊 Explore My Expertise"
+    url: /Expertise/
+  - title: "🛠️ Tools I Built"
     children:
-      - title: Analytics Methods
-        url: "/#analytics-methods"
-      - title: Data Collection
-        url: /Research/Data-Collection/
+      - title: IssueCraft
+        url: "/#issuecraft"
 ```
 
 ## Preview on your computer
