@@ -1,6 +1,7 @@
 ---
 # Edit the introduction to the research section below. Update the menu label separately in _data/navigation.yml if you rename this section.
 layout: archive
+sitemap_list: false
 title: "Research Skills & Analytics Methods"
 permalink: /Research/
 ---

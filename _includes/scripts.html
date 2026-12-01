@@ -14,14 +14,25 @@
 
 {% if page.url == "/" %}
 <script>
-  function openLinkedDetail() {
-    var target = document.getElementById(window.location.hash.slice(1));
+  function openLinkedDetail(hash) {
+    var target = document.getElementById(hash.slice(1));
     if (target && target.matches('details.home-disclosure')) {
       target.open = true;
     }
   }
 
-  window.addEventListener('hashchange', openLinkedDetail);
-  openLinkedDetail();
+  window.addEventListener('hashchange', function () {
+    openLinkedDetail(window.location.hash);
+  });
+
+  document.getElementById('site-nav').addEventListener('click', function (event) {
+    var link = event.target.closest('.dropdown-menu a');
+    if (link && link.origin === window.location.origin &&
+        link.pathname === window.location.pathname && link.hash) {
+      openLinkedDetail(link.hash);
+    }
+  });
+
+  openLinkedDetail(window.location.hash);
 </script>
 {% endif %}

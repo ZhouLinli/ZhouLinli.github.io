@@ -30,11 +30,7 @@ My work in institutional research spans survey design, statistical analysis, and
 <summary>Analytics Methods &amp; Professional Practices</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have developed predictive models to support student success across academic, social, and career outcomes and inform decisions about enrollment, retention, and graduation.
-
-I use methods such as logistic regression, survival analysis, and clustering to study retention, forecast enrollment, and assess impact in higher education. I also explore how AI and large language models can support this work.
-
-I draw on philosophy and psychological research to reflect on professional growth, institutional marketing, relationship management, communication, and personal branding.
+I have developed data models to enhance student success programs across academic, social, and career outcomes, and improving institutional effectiveness in enrollment, retention, and graduation rates.
 
 </div>
 </details>
@@ -43,9 +39,7 @@ I draw on philosophy and psychological research to reflect on professional growt
 <summary>Data Management and Visualization</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have used SQL, R, and Python to improve data quality, automate repetitive work, and make reporting more consistent.
-
-I turn complex datasets into dashboards, infographics, and interactive reports using R, Python, Power BI, and Tableau. I design these visuals to make institutional findings accessible to different audiences.
+I have cultivated a culture of data quality assurance by implementing best practices for ensuring data cleanliness, improving efficiency and consistency with SQL, R, and Python, and presenting data through compelling visualizations.
 
 </div>
 </details>
@@ -54,9 +48,7 @@ I turn complex datasets into dashboards, infographics, and interactive reports u
 <summary>Survey and Mixed-Methods Research</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have worked with campus offices and service providers to design surveys and focus groups, assess student needs, and evaluate interventions and high-impact practices.
-
-I combine survey and mixed-methods research with SQL, database management, and web scraping to prepare raw data for analysis.
+I have collaborated with offices and service providers to develop surveys and focus groups that address their improvement needs. I have also assessed student needs and evaluated interventions and high-impact practices.
 
 </div>
 </details>
@@ -65,9 +57,7 @@ I combine survey and mixed-methods research with SQL, database management, and w
 <summary>Program Assessment and Evaluation</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have evaluated business and operational strategies and reviewed programs involving students, faculty, courses, and services to inform resource allocation, budgeting, and planning.
-
-I use program evaluation to assess impact and help teams decide how to design and deliver programs and services.
+I have evaluated policies (e.g., financial aid strategies) and reviewed programs at various levels—including students, faculty, courses, and services—to optimize resource allocation, budgeting, and planning.
 
 </div>
 </details>
@@ -76,9 +66,7 @@ I use program evaluation to assess impact and help teams decide how to design an
 <summary>Strategic Planning &amp; Business Intelligence</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have conducted market research and compared peer institutions’ trends and outcomes to support strategic planning. I draw on sources such as NCES, IPEDS, NSSE, the National Student Clearinghouse, and web-scraped data.
-
-I explore how classical, Keynesian, behavioral, and institutional economics can inform decisions. I use ideas from researchers such as Daniel Kahneman and Richard Thaler to think about uncertainty, equity and growth, and competition and cooperation.
+I have identified opportunities for institutional effectiveness and policy enhancement through market research. I have compared trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
 
 </div>
 </details>

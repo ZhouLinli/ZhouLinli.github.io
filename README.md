@@ -11,7 +11,7 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | Add or update a tool on the homepage | [`_pages/home.md`](_pages/home.md) → edit the **Tools I Built** section. For a new tool, copy one `<details>` block and replace its title, description, and links. Update the **Tools I Built** submenu in [`_data/navigation.yml`](_data/navigation.yml) to point to the new block’s `id`. |
 | Change the sidebar name, role, email, or social links | [`_config.yml`](_config.yml) → the `author:` block |
 | Replace the headshot | Add your file to [`images/`](images/) and set `author.avatar` in [`_config.yml`](_config.yml) to its filename |
-| Rename, reorder, or add a menu item | [`_data/navigation.yml`](_data/navigation.yml) → set `title` and `url`; use `children` for a dropdown |
+| Rename, reorder, or add a menu item | [`_data/navigation.yml`](_data/navigation.yml) → use `children` for a dropdown and put each destination on a child’s `url` |
 | Add or edit a research article | [`_pages/research/articles/`](_pages/research/articles/) → use `article_section: data-collection` to list it on the Data Collection page |
 | Add or edit a professional development post | [`_posts/`](_posts/) → use a dated Markdown filename |
 | Change spacing, type, or the shared design | [`_sass/_page.scss`](_sass/_page.scss) for homepage and article styles, [`_sass/_variables.scss`](_sass/_variables.scss) for shared theme settings |
@@ -21,12 +21,12 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | Page | Public path | Source |
 | --- | --- | --- |
 | Homepage | `/` | [`_pages/home.md`](_pages/home.md) |
-| Research Skills & Analytics Methods | `/Research/` | [`_pages/research/overview.md`](_pages/research/overview.md) |
+| Research overview (legacy address) | `/Research/` | [`_pages/research/overview.md`](_pages/research/overview.md) |
 | Data Collection | `/Research/Data-Collection/` | [`_pages/research/data-collection.md`](_pages/research/data-collection.md) |
 | Data Visualization | `/Research/Data-Visualization/` | [`_pages/research/data-visualization.md`](_pages/research/data-visualization.md) |
 | Analytics Methods | `/Research/Analytics-Methods/` | [`_pages/research/analytics-methods.md`](_pages/research/analytics-methods.md) |
 | LinkedIn alumni pipeline article | `/Research/Data-Collection/linkedin-alumni-pipeline/` | [`_pages/research/articles/linkedin-alumni-pipeline.md`](_pages/research/articles/linkedin-alumni-pipeline.md) |
-| Professional Development & Business Decisions | `/Synthesis/` | [`_pages/professional-development/overview.md`](_pages/professional-development/overview.md) |
+| Professional development overview (legacy address) | `/Synthesis/` | [`_pages/professional-development/overview.md`](_pages/professional-development/overview.md) |
 | Economics & Business Intelligence | `/Synthesis/Economics/` | [`_pages/professional-development/economics-and-bi.md`](_pages/professional-development/economics-and-bi.md) |
 | Professional & Personal Development | `/Synthesis/Development/` | [`_pages/professional-development/article-list.md`](_pages/professional-development/article-list.md) |
 | Narration Studio article | `/posts/2026/11/local-ai-narration-on-mac/` | [`_posts/2026-11-28-local-ai-narration-on-mac.md`](_posts/2026-11-28-local-ai-narration-on-mac.md) |
@@ -84,6 +84,18 @@ Copy [the research article](_pages/research/articles/linkedin-alumni-pipeline.md
 ### Add a page to the menu
 
 Create a Markdown file in `_pages/` with a `title` and a unique `permalink`, then write its body. Add an entry in `_data/navigation.yml` whose `url` matches that permalink. The menu `title` sets the label on the navigation bar. The page `title` sets the heading visitors see after clicking it.
+
+For a dropdown, give the parent a label and put URLs on the child items. A homepage link such as `/#analytics-methods` uses the `id` of a `<details>` block in `_pages/home.md` and opens the corresponding row. A link such as `/Research/Data-Collection/` matches the destination page’s `permalink`.
+
+```yaml
+main:
+  - title: Explore My Expertise
+    children:
+      - title: Analytics Methods
+        url: "/#analytics-methods"
+      - title: Data Collection
+        url: /Research/Data-Collection/
+```
 
 ## Preview on your computer
 
