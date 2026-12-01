@@ -8,6 +8,7 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | --- | --- |
 | Change the browser title, search description, or public site address | [`_config.yml`](_config.yml) → `title`, `description`, `url`, and `repository` |
 | Change the homepage heading, bio, or project links | [`_pages/home.md`](_pages/home.md) → `title` at the top and Markdown below |
+| Add or update a tool on the homepage | [`_pages/home.md`](_pages/home.md) → edit the **Tools I Built** section. For a new tool, copy one card and replace its title, description, and links. |
 | Change the sidebar name, role, email, or social links | [`_config.yml`](_config.yml) → the `author:` block |
 | Replace the headshot | Add your file to [`images/`](images/) and set `author.avatar` in [`_config.yml`](_config.yml) to its filename |
 | Rename, reorder, or add a menu item | [`_data/navigation.yml`](_data/navigation.yml) → set `title` and `url`; use `children` for a dropdown |

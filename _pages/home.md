@@ -1,5 +1,5 @@
 ---
-# Edit the homepage heading with title and the bio and project links below. Change the sidebar profile in _config.yml. Keep permalink: / for the homepage.
+# Edit the homepage heading with title and the bio, Tools I Built section, and project links below. Change the sidebar profile in _config.yml. Keep permalink: / for the homepage.
 permalink: /
 title: "Linli Zhou: Empowering Decisions through Data Insights"
 excerpt: "About me"
@@ -10,6 +10,8 @@ redirect_from:
 ---
 
 Linli Zhou is an Institutional Research (IR) Analyst at Lasell University, holding a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her expertise spans statistical modeling, data visualization, data management, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
+
+Linli is also an open-source tool developer. She builds tools for work she’s done herself, from assembling an association magazine to recording walkthroughs for reports and presentations.
 
 Driven by a deep passion for data research, Linli eagerly explores innovative ways to automate data reporting with accessible data visualizations, and integrate cutting-edge data modeling techniques into analytics. Her ultimate goal is to empower higher education leaders and campus partners to support student success more effectively.
 
@@ -34,6 +36,26 @@ Linli's recent portfolio showcases a wide array of accomplishments, including:
 <!--- **Federal Reporting and Board of Trustees' Overview KPIs:** Conducting historical analysis and regression modeling for student admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes.-->
   
 - **Strategic Planning**: Identifying opportunities for institutional effectiveness and policy enhancement through market research. This includes comparing trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
+
+## Tools I Built
+
+<div class="home-tools" markdown="1">
+<div class="home-tool" markdown="1">
+### IssueCraft
+
+I built IssueCraft while putting together the OCAIR annual magazine. It turns Markdown articles and photos into a magazine-style PDF and an editable Word document.
+
+[Watch the IssueCraft demo](https://youtu.be/0kGxzXX1WqI) · [View IssueCraft on GitHub](https://github.com/ZhouLinli/issuecraft)
+</div>
+
+<div class="home-tool" markdown="1">
+### Narration Studio
+
+I built Narration Studio to record walkthroughs without rerecording the whole script after every edit. On an Apple Silicon Mac, it generates English, Mandarin Chinese, and Japanese narration from a saved voice sample and exports WAV files.
+
+[Read the Narration Studio walkthrough]({{ '/posts/2026/11/local-ai-narration-on-mac/' | relative_url }}) · [View Narration Studio on GitHub](https://github.com/ZhouLinli/narration-studio)
+</div>
+</div>
 
 {: .home-projects}
 ### Please visit a repository of Linli's [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for more information.
