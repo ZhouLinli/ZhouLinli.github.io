@@ -27,3 +27,14 @@ I built Narration Studio to record walkthroughs without rerecording the whole sc
 
 </div>
 </details>
+
+<details class="home-disclosure" id="portfolio-launchpad">
+<summary><span class="home-disclosure__label">Portfolio Launchpad <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Your work → a website you can share 🌐</span></span></summary>
+<div class="home-disclosure__body" markdown="1">
+
+I built Portfolio Launchpad to help you share your work in one link. Start with the template behind this site, add your own bio, projects, and articles, and publish your portfolio for free with GitHub Pages.
+
+[Watch the Portfolio Launchpad demo](https://youtu.be/7_xKR3H7poo) · [View the template on GitHub](https://github.com/ZhouLinli/ZhouLinli.github.io)
+
+</div>
+</details>
