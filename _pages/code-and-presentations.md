@@ -13,7 +13,7 @@ author_profile: true
 
 See how I approach data reporting, survey analysis, and program evaluation. You can use these examples as a starting point and adapt the approaches to your own analytics projects.
 
-[Browse code examples on GitHub <span aria-hidden="true">↗</span>](https://github.com/ZhouLinli/RCodes4DataAnalytics){: .resource-section__link}
+[Browse code examples on GitHub <span aria-hidden="true">↗</span>](https://github.com/ZhouLinli){: .resource-section__link}
 
 </section>
 
