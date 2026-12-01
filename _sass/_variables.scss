@@ -60,11 +60,19 @@ $code-background-color-dark : $light-gray;
 $text-color                 : $dark-gray;
 $border-color               : $lighter-gray;
 
-$primary-color              : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #f89406;
-$danger-color               : #ee5f5b;
-$info-color                 : #52adc8;
+$brand-blue                 : #174a70;
+$brand-blue-surface         : #e7f0fc;
+$brand-blue-edge            : #4977ad;
+$brand-blue-hover-surface   : #dce9f9;
+$brand-gold                 : #684407;
+$brand-gold-surface         : #fbf4e3;
+$brand-gold-edge            : #b58125;
+
+$primary-color              : $brand-blue;
+$success-color              : #267044;
+$warning-color              : #815b19;
+$danger-color               : #b52b2b;
+$info-color                 : $brand-blue;
 
 /* brands */
 $behance-color              : #1769FF;
@@ -92,7 +100,7 @@ $xing-color                 : #006567;
 /* links */
 $link-color                 : $info-color;
 $link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
+$link-color-visited         : #365b81;
 $masthead-link-color        : $primary-color;
 $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
 

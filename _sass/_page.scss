@@ -498,17 +498,25 @@
 }
 
 .page--home .home-disclosure {
-  --row-bg: #e7f0fc;
-  --row-edge: #4977ad;
+  --row-bg: #{$brand-blue-surface};
+  --row-edge: #{$brand-blue-edge};
+  --row-hover: #{$brand-blue-hover-surface};
 
   margin-bottom: 0.75rem;
   border: 1px solid $border-color;
   border-radius: 0.45rem;
 
-  &:nth-of-type(5n + 2) { --row-bg: #e4f3ef; --row-edge: #398376; }
-  &:nth-of-type(5n + 3) { --row-bg: #f0eafa; --row-edge: #7a5fa0; }
-  &:nth-of-type(5n + 4) { --row-bg: #fcf0db; --row-edge: #9a672d; }
-  &:nth-of-type(5n + 5) { --row-bg: #f9e9e6; --row-edge: #a16057; }
+  &#program-assessment-and-evaluation {
+    --row-bg: #f9e9e6;
+    --row-edge: #a16057;
+    --row-hover: #f5ded9;
+  }
+
+  &#strategic-planning-and-business-intelligence {
+    --row-bg: #fcf0db;
+    --row-edge: #9a672d;
+    --row-hover: #fae8c8;
+  }
 
   > summary {
     padding: 0.7rem 1rem;
@@ -538,18 +546,18 @@
     line-height: 1.65;
 
     p { margin: 0 0 1rem; }
-    strong { color: #174a70; }
+    strong { color: $brand-blue; }
   }
 
   .home-award {
     max-width: 68ch;
     padding: 0.65rem 0.85rem;
-    border-left: 3px solid #b58125;
+    border-left: 3px solid $brand-gold-edge;
     border-radius: 0.2rem;
-    background: #fbf4e3;
+    background: $brand-gold-surface;
     color: #513c1c;
 
-    a { color: #684407; }
+    a { color: $brand-gold; }
   }
 
   .home-disclosure > summary {
@@ -573,7 +581,7 @@
       transition: transform 160ms ease;
     }
 
-    &:hover { background-color: #edf3f8; }
+    &:hover { background-color: var(--row-hover); }
   }
 
   .home-disclosure[open] > summary::before { transform: rotate(45deg); }
@@ -581,5 +589,55 @@
   @media (prefers-reduced-motion: reduce) {
     .home-disclosure > summary,
     .home-disclosure > summary::before { transition: none; }
+  }
+}
+
+.page--expertise {
+  .expertise-article {
+    margin-bottom: 0.75rem;
+    border: 1px solid $border-color;
+    border-radius: 0.45rem;
+
+    summary {
+      padding: 0.7rem 0.9rem;
+      border-radius: 0.4rem;
+      background: $brand-blue-surface;
+      color: $brand-blue;
+      cursor: pointer;
+
+      &:hover { background: $brand-blue-hover-surface; }
+      &:focus-visible {
+        outline: 2px solid $brand-blue;
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  .expertise-article__title { font-weight: 700; }
+
+  .expertise-topic {
+    display: inline-block;
+    max-width: 100%;
+    margin-inline-start: 0.45rem;
+    padding: 0.12rem 0.55rem;
+    border-radius: 1rem;
+    background: #d5e5f7;
+    color: $brand-blue;
+    font-size: 0.75em;
+    vertical-align: middle;
+  }
+
+  .expertise-topic--eair-featured-article {
+    background: $brand-gold-surface;
+    color: $brand-gold;
+  }
+
+  .expertise-article__body { padding: 0.85rem 0.9rem 0; }
+
+  .expertise-home-link {
+    font-family: Georgia, serif;
+    font-size: 0.9em;
+    font-style: italic;
+    font-weight: normal;
   }
 }
