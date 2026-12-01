@@ -1,15 +1,19 @@
 {% if site.author.youtube or site.author.email %}
   <section class="page__footer-contact" aria-labelledby="footer-contact-title">
-    <h2 id="footer-contact-title">Stay in touch</h2>
-    <p>I share research methods, analytics walkthroughs, and tools I build.</p>
+    <div class="page__footer-contact-intro">
+      <h2 id="footer-contact-title">Stay in touch</h2>
+      <p>Have a question, a tool suggestion, or a video idea?</p>
+    </div>
     <div class="page__footer-contact-actions">
       {% if site.author.youtube %}
         <a class="page__footer-subscribe" href="https://www.youtube.com/{{ site.author.youtube | escape }}">
-          Subscribe to Linli Shares Research
+          <i class="fab fa-youtube" aria-hidden="true"></i> Subscribe on YouTube
         </a>
       {% endif %}
       {% if site.author.email %}
-        <a class="page__footer-email" href="mailto:{{ site.author.email | escape }}">Email me</a>
+        <a class="page__footer-email" href="mailto:{{ site.author.email | escape }}">
+          <i class="fas fa-envelope" aria-hidden="true"></i> Email me
+        </a>
       {% endif %}
     </div>
   </section>
