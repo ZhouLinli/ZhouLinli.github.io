@@ -2,6 +2,8 @@
 
 **[Watch the step-by-step demo](https://youtu.be/7_xKR3H7poo)**
 
+[![Your Work. One Link. Watch the Portfolio Launchpad walkthrough](images/portfolio-launchpad-demo.png)](https://youtu.be/7_xKR3H7poo)
+
 Follow along to download the template, make it yours, publish your site, and add your first article.
 
 This repository contains [Linli Zhou’s personal website](https://zhoulinli.github.io/). Download it, replace the bio, photo, links, and articles with your own, and publish your copy for free from a public GitHub repository.
@@ -25,6 +27,8 @@ Build your first version in three passes. Personalize the example, publish it, t
 
 Click **Code → Download ZIP**, unzip it, and open the extracted folder in your editor. Before publishing, go through this checklist.
 
+![The GitHub Code menu with the Download ZIP option](images/portfolio-launchpad-download-zip.png)
+
 - [ ] In `_config.yml`, replace `title`, `name`, and `description`. Set `url` to `https://YOUR-USERNAME.github.io` and `repository` to `YOUR-USERNAME/YOUR-USERNAME.github.io`. Leave `baseurl: ""` for this walkthrough.
 - [ ] In the same file, replace the `author:` fields for the sidebar. Remove contact fields you do not want to publish. Put your headshot in `images/` and set `author.avatar` to its exact filename.
 - [ ] In `_pages/home.md`, replace the page title, excerpt, bio, and experience. Keep `permalink: /` for the homepage.
@@ -46,6 +50,10 @@ git push -u origin main
 ```
 
 On GitHub, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then select **main** and **/ (root)** and save. In **Actions**, open the Pages run and check that it succeeds. Visit `https://YOUR-USERNAME.github.io/`. GitHub Pages builds the Jekyll site, so Ruby is optional for publishing.
+
+![GitHub Pages settings with Deploy from a branch and the root folder selected](images/portfolio-launchpad-pages-settings.png)
+
+*The screenshot shows this repository’s `master` branch. Select `main` for the new repository created above.*
 
 [GitHub Pages quickstart](https://docs.github.com/en/pages/quickstart) · [Configure the publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-github-pages)
 
