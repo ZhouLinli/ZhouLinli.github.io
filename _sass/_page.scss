@@ -656,8 +656,11 @@
 
   h2 {
     margin: 0 0 0.65rem;
-    padding: 0;
+    padding: 0.7rem 1rem;
     border: 0;
+    border-inline-start: 0.32rem solid $brand-blue-edge;
+    border-radius: 0.4rem;
+    background: $brand-blue-surface;
     color: $brand-blue;
   }
 
