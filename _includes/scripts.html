@@ -45,8 +45,9 @@
 <script>
   function openLinkedDetail(hash) {
     var target = document.getElementById(hash.slice(1));
-    if (target && target.matches('details.home-disclosure')) {
-      target.open = true;
+    var detail = target && target.closest('details.home-disclosure');
+    if (detail) {
+      detail.open = true;
     }
   }
 

@@ -498,32 +498,16 @@
 }
 
 .page--home .home-disclosure {
-  --row-bg: #{$brand-blue-surface};
-  --row-edge: #{$brand-blue-edge};
-  --row-hover: #{$brand-blue-hover-surface};
-
   margin-bottom: 0.75rem;
   border: 1px solid $border-color;
   border-radius: 0.45rem;
 
-  &#program-assessment-and-evaluation {
-    --row-bg: #f9e9e6;
-    --row-edge: #a16057;
-    --row-hover: #f5ded9;
-  }
-
-  &#strategic-planning-and-business-intelligence {
-    --row-bg: #fcf0db;
-    --row-edge: #9a672d;
-    --row-hover: #fae8c8;
-  }
-
   > summary {
     padding: 0.7rem 1rem;
-    border-left: 0.32rem solid var(--row-edge);
+    border-left: 0.32rem solid $brand-blue-edge;
     border-radius: 0.4rem;
-    background: var(--row-bg);
-    color: #202c3a;
+    background: $brand-blue-surface;
+    color: $brand-blue;
     font-weight: 700;
     cursor: pointer;
     overflow-wrap: anywhere;
@@ -531,7 +515,17 @@
     &:focus-visible { outline: 2px solid #27476b; outline-offset: 2px; }
   }
 
+  &__label {
+    flex: 1;
+    min-width: 0;
+  }
+
   &__subtitle { font-weight: 400; }
+
+  @media (max-width: 600px) {
+    &__separator { display: none; }
+    &__subtitle { display: block; }
+  }
 
   &__body {
     padding: 0.9rem 1rem 0;
@@ -581,7 +575,7 @@
       transition: transform 160ms ease;
     }
 
-    &:hover { background-color: var(--row-hover); }
+    &:hover { background-color: $brand-blue-hover-surface; }
   }
 
   .home-disclosure[open] > summary::before { transform: rotate(45deg); }
@@ -635,9 +629,7 @@
   .expertise-article__body { padding: 0.85rem 0.9rem 0; }
 
   .expertise-home-link {
-    font-family: Georgia, serif;
-    font-size: 0.9em;
-    font-style: italic;
-    font-weight: normal;
+    color: $brand-blue;
+    font-weight: 400;
   }
 }

@@ -28,60 +28,43 @@ redirect_from:
 
 ---
 
-## Analytics & Business Intelligence Experience
+## Analytics & BI Experience
 {: #research--analytics-experience}
 
-I design surveys, analyze student outcomes, and evaluate programs. I also use reporting and peer benchmarking to help campus leaders track enrollment, retention, and graduation trends and make planning decisions.
+I collect and manage data, build statistical models, and evaluate programs to help leaders make decisions.
 
-<details class="home-disclosure" id="analytics-methods">
-<summary>Analytics Methods &amp; Professional Practices</summary>
+<details class="home-disclosure" id="survey-and-mixed-methods-research">
+<summary><span class="home-disclosure__label">Data Collection <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Surveys, Focus Groups &amp; Web Scraping</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-I’ve developed data models to help strengthen student success programs across academic, social, and career outcomes. The questions I work on include how institutions enroll students, support their progress, and help them graduate.
-
-For federal reporting and the Board of Trustees’ review of key performance indicators, I’ve conducted historical analyses and built regression models. That work covers admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes. I use the findings to inform decisions about enrollment, retention, and graduation.
+I design surveys and focus groups with campus partners to understand student needs and identify where services can improve. I also collect data from public websites for peer benchmarking, organizing it into a consistent format so institutions can be compared.
 
 </div>
 </details>
 
 <details class="home-disclosure" id="data-management-and-visualization">
-<summary>Data Management and Visualization</summary>
+<summary><span class="home-disclosure__label">Data Management <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">SQL, Visualization &amp; Dashboards</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-I use SQL, R, and Python to check data quality and make reporting more consistent. I turn the results into visualizations that campus partners can use to see trends and investigate changes.
+I use SQL to prepare institutional data for reporting and R and Python to automate recurring checks. I build visualizations and dashboards that help campus partners track enrollment, retention, and course outcomes and investigate changes over time.
 
 </div>
 </details>
 
-<details class="home-disclosure" id="survey-and-mixed-methods-research">
-<summary>Survey and Mixed-Methods Research</summary>
+<details class="home-disclosure" id="analytics-methods">
+<summary><span class="home-disclosure__label">Statistical Modeling <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Regression &amp; Population Inference</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-When a campus office or service provider has a question, I work with them to decide what we need to learn and design surveys and focus groups around it.
-
-I’ve used that research to assess student needs, evaluate interventions and high-impact practices, and identify where campus services can improve.
+I use regression models and historical data to study enrollment, retention, and graduation and help leaders interpret changes in key metrics, including for federal reporting and Board of Trustees reviews. When working with survey data, I check who responded, who may be underrepresented, and how much uncertainty to report when drawing conclusions about the broader student population.
 
 </div>
 </details>
 
 <details class="home-disclosure" id="program-assessment-and-evaluation">
-<summary>Program Assessment and Evaluation</summary>
+<summary><span class="home-disclosure__label"><span id="strategic-planning-and-business-intelligence"></span>Impact Measurement <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">A/B Testing &amp; Program Evaluation</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-My evaluation work has included reviewing financial aid strategies and assessing programs at several levels, from students and faculty to courses and services.
-
-I bring those reviews into discussions about resource allocation, budgeting, and planning. The findings give teams a basis for deciding where to direct resources and what to prioritize.
-
-</div>
-</details>
-
-<details class="home-disclosure" id="strategic-planning-and-business-intelligence">
-<summary>Strategic Planning &amp; Business Intelligence</summary>
-<div class="home-disclosure__body" markdown="1">
-
-I use market research and peer benchmarking to identify performance gaps, track trends, and help leaders set planning priorities. To compare peer institutions’ trends and outcomes, I’ve drawn on the National Center for Education Statistics, IPEDS, NSSE, the National Student Clearinghouse, and web-scraped data.
-
-Within the institution, I’ve analyzed faculty workload and performance and studied how students move through programs. This work has helped inform decisions about which programs to launch or discontinue.
+I evaluate student success programs by comparing outcomes for students who receive an intervention with those for a comparison group. I use student success measures such as course completion and retention to assess how an intervention is working. I also use peer benchmarks and program reviews to help teams decide where to refine services or direct resources.
 
 </div>
 </details>
@@ -91,7 +74,7 @@ Within the institution, I’ve analyzed faculty workload and performance and stu
 ## Tools I Built
 
 <details class="home-disclosure" id="issuecraft">
-<summary>IssueCraft <span class="home-disclosure__subtitle">｜ Turn Markdown into a magazine PDF and Word document</span></summary>
+<summary><span class="home-disclosure__label">IssueCraft <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Turn Markdown into a magazine PDF and Word document</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
 I built IssueCraft while putting together the OCAIR annual magazine. It turns Markdown articles and photos into a magazine-style PDF and an editable Word document.
@@ -102,7 +85,7 @@ I built IssueCraft while putting together the OCAIR annual magazine. It turns Ma
 </details>
 
 <details class="home-disclosure" id="narration-studio">
-<summary>Narration Studio <span class="home-disclosure__subtitle">｜ Generate multilingual voiceovers in your own voice</span></summary>
+<summary><span class="home-disclosure__label">Narration Studio <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Generate multilingual voiceovers in your own voice</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
 I built Narration Studio to record walkthroughs without rerecording the whole script after every edit. On an Apple Silicon Mac, it generates English, Mandarin Chinese, and Japanese narration from a saved voice sample and exports WAV files.
