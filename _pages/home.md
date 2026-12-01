@@ -11,13 +11,11 @@ redirect_from:
 
 <div class="home-bio" markdown="1">
 
-**Institutional research.** Linli Zhou is an Institutional Research (IR) Analyst at Lasell University and holds a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her work spans **statistical modeling**, **data visualization**, **data management**, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
+I’m an Institutional Research Analyst at Lasell University. I help campus leaders understand what drives student success and use evidence to improve programs and services.
 
-**Open-source tools.** Linli builds tools for work she’s done herself, from assembling an association magazine to recording walkthroughs for reports and presentations.
+I also teach research methods and build open-source tools for sharing research.
 
-**Reporting and student success.** Linli explores ways to automate reporting, make data visualizations more accessible, and incorporate new modeling techniques into analytics. She does this work to help higher education leaders and campus partners support student success.
-
-**Teaching and professional development.** Linli teaches and shares research methods and leads professional development initiatives for the institutional research community.
+<span aria-hidden="true">🎓</span> **Education**　Ph.D. in Social Science and Comparative Education, UCLA
 
 </div>
 
@@ -30,8 +28,6 @@ redirect_from:
 
 ## Analytics & BI Experience
 {: #research--analytics-experience}
-
-I collect and manage data, build statistical models, and evaluate programs to help leaders make decisions.
 
 <details class="home-disclosure" id="survey-and-mixed-methods-research">
 <summary><span class="home-disclosure__label">Data Collection <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Surveys, Focus Groups &amp; Web Scraping</span></span></summary>
@@ -51,20 +47,13 @@ I use **SQL to prepare institutional data for reporting** and R and Python to au
 </div>
 </details>
 
-<details class="home-disclosure" id="analytics-methods">
-<summary><span class="home-disclosure__label">Statistical Modeling <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Regression &amp; Population Inference</span></span></summary>
-<div class="home-disclosure__body" markdown="1">
-
-I use **regression models** and historical data to study enrollment, retention, and graduation and help leaders interpret changes in key metrics, including for federal reporting and Board of Trustees reviews. When working with survey data, I check who responded, **who may be underrepresented**, and how much uncertainty to report when drawing conclusions about the broader student population.
-
-</div>
-</details>
-
 <details class="home-disclosure" id="program-assessment-and-evaluation">
-<summary><span class="home-disclosure__label"><span id="strategic-planning-and-business-intelligence"></span>Impact Measurement <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">A/B Testing &amp; Program Evaluation</span></span></summary>
+<summary><span class="home-disclosure__label"><span id="analytics-methods"></span><span id="strategic-planning-and-business-intelligence"></span>Impact Measurement <span class="home-disclosure__separator" aria-hidden="true">｜</span> <span class="home-disclosure__subtitle">Statistical Modeling &amp; Program Evaluation</span></span></summary>
 <div class="home-disclosure__body" markdown="1">
 
-I evaluate student success programs by comparing outcomes for students who receive an intervention with those for a comparison group. I use student success measures such as **course completion and retention** to assess how an intervention is working. I also use peer benchmarks and program reviews to help teams decide where to refine services or direct resources.
+**Statistical modeling and inference.** I use **regression models** and historical data to study enrollment, retention, and graduation, including for federal reporting and Board of Trustees reviews. For **population inference** from survey data, I check who responded, who may be underrepresented, and how much uncertainty to report when drawing conclusions about the broader population.
+
+**Program evaluation.** I compare outcomes for students who receive an intervention with those of a comparison group, using measures such as course completion and retention. I use **A/B testing** when random assignment is feasible and assess how the comparison group was formed in other evaluations. I use these results and peer benchmarks to help teams decide where to refine services or direct resources.
 
 </div>
 </details>
