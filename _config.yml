@@ -1,268 +1,46 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
-#
-# How to restart the server process:
-#   1. In the terminal where `jekyll serve` is running, press Ctrl+C to stop it.
-#   2. Run `jekyll serve` (or `bundle exec jekyll serve`) again to restart.
-#   Alternatively, if running in the background, find the PID via `ps aux | grep jekyll`,
-#   kill it with `kill <PID>`, then start the server again.
+title: "Linli Zhou, PhD | Data Analyst"
+name: "Linli Zhou, PhD"
+description: "Institutional research, analytics methods, and practical tools for communicating data."
+url: "https://zhoulinli.github.io"
+baseurl: ""
+repository: ZhouLinli/ZhouLinli.github.io
+locale: en-US
+timezone: America/Los_Angeles
+words_per_minute: 160
+future: false
 
-# Site Settings
-locale                   : "en-US"
-title                    : "Linli Zhou, PhD | Data Analyst" #"Linli Zhou / HomePage" when having multiple page in the navigation_bar in _data folder in this repo
-title_separator          : "-"
-name                     : &name "Linli Zhou, PhD"
-description              : &description "personal description"
-url                      : "https://ZhouLinli.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "ZhouLinli/ZhouLinli.github.io"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
-breadcrumbs              : false # true, false (default)
-words_per_minute         : 160
-future                   : true
-read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false #change to true to add link to talkmap on talks page
-comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            :
-  discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
-  facebook:
-    appid                :
-    num_posts            : # 5 (default)
-    colorscheme          : # "light" (default), "dark"
-staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
-  transforms:
-    email                : "md5"
-  generatedFields:
-    date:
-      type               : "date"
-      options:
-        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
-atom_feed:
-  path                   : # blank (default) uses feed.xml
-
-# SEO Related
-google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
-
-# Social Sharing
-twitter:
-  username               : &twitter
-facebook:
-  username               :
-  app_id                 :
-  publisher              :
-og_image                 :  # Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
-
-
-# Analytics
-analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          :
-
-
-# Site Author
 author:
-  name             : "Linli Zhou, PhD"
-  avatar           : "headshot_side.jpeg" #"profile.png"
-  #
-  # ─────────────────────────────────────────────────────────────────
-  # AVATAR SHAPE (oval ↔ rectangle)
-  # ─────────────────────────────────────────────────────────────────
-  # The avatar currently displays as an OVAL (circular crop).
-  # This is controlled by CSS in _sass/_sidebar.scss at:
-  #
-  #   .author__avatar img {
-  #     border-radius: 50%;   ← change this value
-  #   }
-  #
-  #   • border-radius: 50%    → OVAL (current, default by Minimal Mistakes)
-  #   • border-radius: 0      → SQUARE (sharp corners, no rounding)
-  #   • border-radius: 4px    → SLIGHTLY ROUNDED RECTANGLE (4px corners)
-  #   • border-radius: 12px   → PILL-SHAPED RECTANGLE (12px corners)
-  #   • border-radius: 0 12px 12px 0  → ASYMMETRIC (e.g. round only right side)
-  #
-  # Edit _sass/_sidebar.scss (line ~87), then restart jekyll serve.
-  # The avatar image itself should be a decent-resolution JPEG/PNG
-  # (e.g. 350×350 px minimum). If it looks stretched, also adjust
-  # max-width on line ~86 of the same file.
-  # ─────────────────────────────────────────────────────────────────
-  bio              : "Institutional Researcher"
-  location         : "Santa Clara, CA" #| Seattle, WA
-  employer         : "Lasell University (MA)"
-  linkedin         : "linlizhou/" #https://www.linkedin.com/in/ not needed
-  googlescholar    : "https://tinyurl.com/LinliScholar"
-  email            : "linli.zhou@ucla.edu"
-  researchgate     : #"https://www.researchgate.net/profile/Linli-Zhou-4?ev=hdr_xprf" #example: "https://www.researchgate.net/profile/yourprofile" 
-  orcid            : #"https://orcid.org/0000-0003-3870-4225"
-  github           : #"ZhouLinli" #not need to add https://github.com/
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  wikipedia        :
-  youtube          : "@LinliSharesResearch" #have to be youtube.com/user: https://www.youtube.com/@LinliSharesResearch
-  twitter          : #"Linli_Zhou" #https://twitter.com/ not needed
-  weibo            : #"https://tinyurl.com/LinliDataScienceBlog"#can't work
-  instagram        :
-  flickr           :
-  facebook         :
-  pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  foursquare       :
-  google_plus      :
-  keybase          :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  pinterest        :
-  soundcloud       :
-  steam            :
-  tumblr           :
-  vine             :
-  xing             :
+  name: "Linli Zhou, PhD"
+  avatar: headshot_side.jpeg
+  bio: Institutional Researcher
+  location: "Santa Clara, CA"
+  employer: "Lasell University (MA)"
+  email: linli.zhou@ucla.edu
+  linkedin: linlizhou/
+  youtube: "@LinliSharesResearch"
+  googlescholar: https://tinyurl.com/LinliScholar
 
-
-
-# Reading Files
 include:
-  - .htaccess
   - _pages
-  - files
 exclude:
-  # Repository documentation and theme examples are kept out of the published site.
   - AGENTS.md
-  - CHANGELOG.md
-  - CONTRIBUTING.md
   - README.md
-  - _0TABS-GUIDE.md
-  - _config.dev.yml
-  - Gemfile.lock
-  - markdown_generator
-  - talkmap
-  - talkmap.ipynb
-  - talkmap.py
-  - files/paper1.pdf
-  - files/paper2.pdf
-  - files/paper3.pdf
-  - _pages/sampletab
-  - _pages/archive-layout-with-content.md
-  - _pages/cv.md
-  - _pages/markdown.md
-  - _pages/non-menu-page.md
-  - _pages/portfolio.html
-  - _pages/presentations.html
-  - _pages/publications.md
-  - _pages/talkmap.html
-  - _pages/teaching.html
-  - _pages/tab2_essay/2.1econ/0main_econ.html
-  - _pages/tab2_essay/2.1econ/0main_econ_files
-  - _pages/tab1_research/1.1collect/article-2.md
-  - _pages/tab1_research/1.1collect/article-3.md
-  - _pages/tab1_research/1.2viz/article-1.md
-  - _pages/tab1_research/1.2viz/article-2.md
-  - _pages/tab1_research/1.2viz/article-3.md
-  - _pages/tab1_research/1.3analytics/article-1.md
-  - _pages/tab1_research/1.3analytics/article-2.md
-  - _pages/tab1_research/1.3analytics/article-3.md
-  - _pages/tab2_essay/2.1econ/article-1.md
-  - _pages/tab2_essay/2.2ppdev/article-1.md
-  - _posts/2012-08-14-blog-post-1.md
-  - _posts/2013-08-14-blog-post-2.md
-  - _posts/2014-08-14-blog-post-3.md
-  - _posts/2015-08-14-blog-post-4.md
-  - _posts/2199-01-01-future-post.md
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
-  - .bundle
-  - .jekyll-assets-cache
-  - .sass-cache
-  - CHANGELOG
-  - Capfile
-  - Gemfile
-  - Gruntfile.js
   - LICENSE
-  - README
-  - Rakefile
+  - Gemfile
+  - Gemfile.lock
+  - _config.dev.yml
+  - package.json
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
-  - node_modules
-  - package.json
-  - tmp
-  - vendor
-keep_files:
-  - .git
-  - .svn
-encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
-# Conversion
-markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
-
-
-# Markdown Processing
-kramdown:
-  input: GFM
-  hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
-
-
-# Collections
-collections:
-  teaching:
-    output: false
-    permalink: /:collection/:path/
-  publications:
-    output: false
-    permalink: /:collection/:path/
-  portfolio:
-    output: false
-    permalink: /:collection/:path/
-  talks:
-    output: false
-    permalink: /:collection/:path/
-
-
-# Defaults
 defaults:
-  # _posts
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
   - scope:
       path: ""
       type: posts
@@ -270,113 +48,18 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
-      comments: true
-      share: true
-      related: true
-  # _pages
-  - scope:
-      path: ""
-      type: pages
-    values:
-      layout: single
-      author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
       share: true
 
-# Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
 
-
-# Outputting
 permalink: /:categories/:title/
-# paginate: 5 # amount of posts to show
-# paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-
-
-# Plugins
-plugins:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jekyll-redirect-from
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
-
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
 tag_archive:
   type: liquid
   path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
 
-
-# HTML Compression
-# - http://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from

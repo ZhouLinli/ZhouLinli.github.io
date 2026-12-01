@@ -17,10 +17,6 @@
       {% unless article.date and article.title and article.published != false %}
         {% continue %}
       {% endunless %}
-      {% assign article_title = article.title | downcase %}
-      {% if article_title contains 'placeholder' or article_title contains 'blog post number' or article_title == 'future blog post' %}
-        {% continue %}
-      {% endif %}
       {% assign article_date = article.date | date: '%s' | plus: 0 %}
       {% if article.url != page.url and article_date < current_date and article_date <= now and article_date > previous_date %}
         {% assign previous_article = article %}
