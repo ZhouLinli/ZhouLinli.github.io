@@ -18,6 +18,8 @@ Beyond her role as a skilled and passionate researcher, Linli is also an educato
 
 Linli's recent portfolio showcases a wide array of accomplishments, including:
 
+{: .home-experience}
+
 - **Predictive Analytics**: Developing data models to enhance student success programs across academic, social, and career outcomes, and improving institutional effectiveness in enrollment, retention, and graduation rates.
 
 - **Data Management and Visualization**: Cultivating a culture of data quality assurance by implementing best practices for ensuring data cleanliness, enhancing efficiency and consistency through coding in SQL, R, and Python, and presenting data through compelling visualizations.
@@ -32,6 +34,7 @@ Linli's recent portfolio showcases a wide array of accomplishments, including:
   
 - **Strategic Planning**: Identifying opportunities for institutional effectiveness and policy enhancement through market research. This includes comparing trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
 
+{: .home-projects}
 ### Please visit a repository of Linli's [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for more information.
 
 <!--**|Topics|Methodology|-->

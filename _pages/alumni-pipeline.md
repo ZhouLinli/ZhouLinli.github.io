@@ -1,5 +1,6 @@
 ---
 layout: single
+mermaid: true
 title: "Building a LinkedIn Data Pipeline for Alumni Outcomes"
 permalink: /Research/Data-Collection/linkedin-alumni-pipeline/
 date: 2026-07-28

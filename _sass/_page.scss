@@ -399,3 +399,67 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+.page--home {
+  .page__content {
+    > p {
+      max-width: 70ch;
+    }
+
+    .home-experience {
+      padding-left: 1.25em;
+
+      > li {
+        margin-bottom: 1em;
+      }
+
+      > li > strong:first-child {
+        display: inline-block;
+        margin-bottom: 0.15em;
+      }
+    }
+
+    .home-projects {
+      margin: 1.5em 0;
+      padding: 0.85em 1em;
+      border-left: 3px solid $border-color;
+      font-size: 1em;
+      line-height: 1.5;
+    }
+  }
+}
+
+.page--article .page__content {
+  max-width: 76ch;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+
+  h2,
+  h3 {
+    scroll-margin-top: 1em;
+  }
+
+  pre,
+  table {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-wrap: normal;
+  }
+
+  table {
+    display: block;
+  }
+
+  .mermaid,
+  code.language-mermaid {
+    display: block;
+    margin: 1.5em 0;
+    background: transparent;
+    text-align: center;
+
+    svg {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+}
