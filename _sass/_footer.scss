@@ -90,6 +90,10 @@
   font-weight: 600;
   text-decoration: none;
 
+  @include breakpoint($large) {
+    min-height: 2.4rem;
+  }
+
   &:hover {
     background-color: $brand-blue-surface;
   }
