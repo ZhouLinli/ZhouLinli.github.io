@@ -418,4 +418,4 @@ The survey isn't dead. But it's no longer the only game in town. For every insti
 
 ---
 
-← Back to [Data Collection Articles](/Research/Data-Collection/)
+← Back to [Data Collection](/Research/Data-Collection/)

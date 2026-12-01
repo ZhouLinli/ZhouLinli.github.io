@@ -153,3 +153,43 @@
 .greedy-nav .hidden-links .has-dropdown:focus-within .dropdown-menu {
   display: block;
 }
+
+.greedy-nav .has-dropdown .dropdown-menu > li {
+  display: block;
+  width: 100%;
+  font-weight: normal;
+}
+
+.greedy-nav .has-dropdown .dropdown-menu > li > a {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+}
+
+.greedy-nav .has-dropdown .dropdown-menu > li > a::before {
+  content: none;
+}
+
+.greedy-nav .has-dropdown > .dropdown-trigger {
+  margin: 0.2rem 0.35rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.45rem;
+  font-weight: 700;
+
+  &:hover,
+  &:focus-visible {
+    box-shadow: 0 0 0 2px currentColor;
+  }
+}
+
+.greedy-nav .has-dropdown > .dropdown-trigger--expertise {
+  color: #174a84;
+  background: #e7f0fc;
+}
+
+.greedy-nav .has-dropdown > .dropdown-trigger--tools {
+  color: #07564b;
+  background: #e4f3ef;
+}
