@@ -20,13 +20,20 @@ I share how I collect and analyze data, build tools, and communicate findings th
 {% for entry in sorted_articles %}
 {% assign article_index = entry | split: ':' | last | plus: 0 %}
 {% assign article = articles[article_index] %}
-### {{ article.title }}
-
-{% if article.expertise_topic %}**{{ article.expertise_topic }}**{% endif %}
+<details class="expertise-article">
+<summary>
+  <span class="expertise-article__title">{{ article.title | escape }}</span>
+  {% if article.expertise_topic %}<span class="expertise-topic expertise-topic--{{ article.expertise_topic | slugify }}">{{ article.expertise_topic | escape }}</span>{% endif %}
+</summary>
+<div class="expertise-article__body" markdown="1">
 
 {{ article.excerpt | strip_html }}
 
 [Read the article]({{ article.url | relative_url }}){: aria-label="Read {{ article.title | escape }}"}
+
+</div>
+</details>
+
 {% endfor %}
 
 ---
@@ -37,7 +44,7 @@ I share how I collect and analyze data, build tools, and communicate findings th
 
 Browse sample code and project examples from my institutional research work, including data reporting, survey analysis, and program evaluation.
 
-[Explore code samples on GitHub](https://github.com/ZhouLinli/RCodes4DataAnalystics)
+[Explore code samples on GitHub](https://github.com/ZhouLinli/RCodes4DataAnalytics)
 
 ### Linli Shares Research
 
@@ -47,4 +54,46 @@ Watch presentations, methods explainers, and project walkthroughs on how I work 
 
 ---
 
-[← Back to Home]({{ '/' | relative_url }})
+[← Back to Home]({{ '/' | relative_url }}){: .expertise-home-link}
+
+<style>
+  .page__content .expertise-article {
+    margin-bottom: .75rem;
+    border: 1px solid #d8e1e7;
+    border-radius: .45rem;
+  }
+  .expertise-article summary {
+    padding: .7rem .9rem;
+    border-radius: .4rem;
+    background: #f1f5f8;
+    color: #243345;
+    cursor: pointer;
+  }
+  .expertise-article summary:hover { background: #e8eff5; }
+  .expertise-article summary:focus-visible {
+    outline: 2px solid #27476b;
+    outline-offset: 2px;
+  }
+  .expertise-article__title { font-weight: 700; }
+  .expertise-topic {
+    display: inline-block;
+    max-width: 100%;
+    margin-inline-start: .45rem;
+    padding: .12rem .55rem;
+    border-radius: 1rem;
+    background: #e8eef3;
+    color: #34495d;
+    font-size: .75em;
+    vertical-align: middle;
+  }
+  .expertise-topic--ai-workflow-automation { background: #eee6fa; color: #553575; }
+  .expertise-topic--data-collection { background: #def1e9; color: #14594d; }
+  .expertise-article__body { padding: .85rem .9rem 0; }
+  .page__content .expertise-home-link {
+    color: #454b52;
+    font-family: Georgia, serif;
+    font-size: .9em;
+    font-style: italic;
+    font-weight: normal;
+  }
+</style>
