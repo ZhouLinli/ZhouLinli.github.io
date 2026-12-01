@@ -125,25 +125,91 @@
   content: none;
 }
 
-.greedy-nav .has-dropdown > .dropdown-trigger,
-.greedy-nav .masthead__menu-item > .masthead-link--expertise {
-  margin: 0.2rem 0.35rem;
-  padding: 0.45rem 0.7rem;
+/* Keep links and disclosure controls on the same type scale. */
+.greedy-nav .masthead__menu-item > .masthead-link--expertise,
+.greedy-nav .has-dropdown > .dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0.55em 0.85em;
   border-radius: 0.45rem;
-  font-weight: 700;
+  font: 700 0.9rem/1.4 $sans-serif-narrow;
 
-  &:hover,
-  &:focus-visible {
-    box-shadow: 0 0 0 2px currentColor;
+  &:hover {
+    box-shadow: 0 0 0 1px currentColor;
   }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+
+.greedy-nav .visible-links .masthead-link--expertise::before {
+  content: none;
 }
 
 .greedy-nav .masthead__menu-item > .masthead-link--expertise {
   color: #174a84;
-  background: #e7f0fc;
+  background: #edf3fb;
+}
+
+.greedy-nav .has-dropdown > .dropdown-trigger {
+  list-style: none;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &::after {
+    content: "";
+    width: 0.4em;
+    height: 0.4em;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-0.1em) rotate(45deg);
+  }
 }
 
 .greedy-nav .has-dropdown > .dropdown-trigger--tools {
   color: #07564b;
-  background: #e4f3ef;
+  background: #edf6f3;
+}
+
+.greedy-nav .has-dropdown[open] > .dropdown-trigger::after {
+  transform: translateY(0.1em) rotate(225deg);
+}
+
+.greedy-nav .visible-links > .masthead__menu-item + .masthead__menu-item {
+  padding-left: 0.5rem;
+}
+
+.greedy-nav .hidden-links > .masthead__menu-item {
+  padding: 0.25rem;
+}
+
+@media (min-width: 1100px) {
+  .greedy-nav .visible-links {
+    margin-inline: auto;
+  }
+
+  .greedy-nav .visible-links > .masthead__menu-item--lg {
+    position: absolute;
+    inset-inline-start: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: calc(50% - 13rem);
+    padding: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .greedy-nav .visible-links > .masthead__menu-item + .masthead__menu-item {
+    padding-left: 0;
+  }
+
+  .greedy-nav .visible-links > .masthead__menu-item:nth-child(n + 3) {
+    padding-left: 1rem;
+  }
 }
