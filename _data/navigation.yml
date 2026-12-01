@@ -4,15 +4,17 @@ main:
     accent: expertise
     children:
       - title: Analytics Methods & Professional Practices
-        url: /Research/Analytics-Methods/
+        url: "/#analytics-methods"
       - title: Data Management and Visualization
-        url: /Research/Data-Visualization/
+        url: "/#data-management-and-visualization"
       - title: Survey and Mixed-Methods Research
         url: /Research/Data-Collection/
       - title: Program Assessment and Evaluation
         url: "/#program-assessment-and-evaluation"
       - title: Strategic Planning & Business Intelligence
-        url: /Synthesis/Economics/
+        url: "/#strategic-planning-and-business-intelligence"
+      - title: Professional & Personal Development
+        url: /Synthesis/Development/
   - title: Tools I Built
     accent: tools
     children:

@@ -26,10 +26,8 @@
     <nav class="pagination" aria-label="Article navigation">
       {% if previous_article %}
         <a href="{{ base_path }}{{ previous_article.url }}" class="pagination--pager" title="{{ previous_article.title | escape }}">Previous</a>
-      {% else %}
-        <span class="pagination--pager disabled">Previous</span>
       {% endif %}
-      <a href="{{ base_path }}/" class="pagination--pager" title="Home">Next</a>
+      <a href="{{ base_path }}/" class="pagination--pager" title="Home">Home</a>
     </nav>
   {% endif %}
 {% else %}

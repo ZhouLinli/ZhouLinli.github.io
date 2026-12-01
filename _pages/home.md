@@ -26,19 +26,11 @@ Beyond her role as a skilled and passionate researcher, Linli is also an educato
 
 My work in institutional research spans survey design, statistical analysis, and program evaluation. I share the methods I use and what I’ve learned about communicating data and supporting decisions.
 
-Linli's recent portfolio showcases a wide array of accomplishments, including:
-
 <details class="home-disclosure" id="analytics-methods">
 <summary>Analytics Methods &amp; Professional Practices</summary>
 <div class="home-disclosure__body" markdown="1">
 
-Developing data models to enhance student success programs across academic, social, and career outcomes, and improving institutional effectiveness in enrollment, retention, and graduation rates.
-
-Statistical modeling and predictive analytics for higher education: logistic regression, survival analysis, clustering, and program evaluation techniques. Covers AI and LLM applications in higher education, and the analytical methods used in retention studies, enrollment forecasting, and impact assessment.
-
-A space for synthesizing diverse wisdom — from ancient philosophies to modern psychological research — into actionable perspectives on personal and professional growth. This column bridges deep self-reflection with practical career strategies, covering core human development principles alongside real-world insights on institutional marketing, professional relationship management, dynamic communication strategies, and the art of personal branding.
-
-[Analytics Methods](/Research/Analytics-Methods/) · [Professional & Personal Development](/Synthesis/Development/)
+I have developed data models to enhance student success programs across academic, social, and career outcomes, and improving institutional effectiveness in enrollment, retention, and graduation rates.
 
 </div>
 </details>
@@ -47,11 +39,7 @@ A space for synthesizing diverse wisdom — from ancient philosophies to modern 
 <summary>Data Management and Visualization</summary>
 <div class="home-disclosure__body" markdown="1">
 
-Cultivating a culture of data quality assurance by implementing best practices for ensuring data cleanliness, enhancing efficiency and consistency through coding in SQL, R, and Python, and presenting data through compelling visualizations.
-
-Transforming complex datasets into clear, compelling visuals. Showcases dashboards, infographics, and interactive reports built with R, Python, and PowerBI/Tableau. Design principles for making institutional insights accessible to diverse stakeholders.
-
-[Data Visualization](/Research/Data-Visualization/)
+I have cultivated a culture of data quality assurance by implementing best practices for ensuring data cleanliness, improving efficiency and consistency with SQL, R, and Python, and presenting data through compelling visualizations.
 
 </div>
 </details>
@@ -60,11 +48,7 @@ Transforming complex datasets into clear, compelling visuals. Showcases dashboar
 <summary>Survey and Mixed-Methods Research</summary>
 <div class="home-disclosure__body" markdown="1">
 
-Collaborating with offices and service providers to develop surveys and focus groups that address their improvement needs. This includes assessing student needs and evaluating interventions and high-impact practices.
-
-Foundational methods for gathering empirical evidence: survey design and mixed-methods research, SQL and database management for institutional data, and web scraping techniques. Covers the data pipeline from raw collection to clean, analysis-ready datasets.
-
-[Data Collection](/Research/Data-Collection/)
+I have collaborated with offices and service providers to develop surveys and focus groups that address their improvement needs. I have also assessed student needs and evaluated interventions and high-impact practices.
 
 </div>
 </details>
@@ -73,11 +57,7 @@ Foundational methods for gathering empirical evidence: survey design and mixed-m
 <summary>Program Assessment and Evaluation</summary>
 <div class="home-disclosure__body" markdown="1">
 
-Evaluating business and operational strategies and reviewing programs at various levels—including students, faculty, courses, and services—to optimize resource allocation, budgeting, and planning.
-
-Program evaluation techniques help assess impact and guide business decisions about how programs and services are designed and delivered.
-
-[Analytics Methods](/Research/Analytics-Methods/)
+I have evaluated policies (e.g., financial aid strategies) and reviewed programs at various levels—including students, faculty, courses, and services—to optimize resource allocation, budgeting, and planning.
 
 </div>
 </details>
@@ -86,11 +66,7 @@ Program evaluation techniques help assess impact and guide business decisions ab
 <summary>Strategic Planning &amp; Business Intelligence</summary>
 <div class="home-disclosure__body" markdown="1">
 
-Identifying opportunities for institutional effectiveness and strategic decision-making through market research. This includes comparing trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
-
-Exploring economic schools of thought — classical, Keynesian, behavioral, institutional — and their real-world applications. Includes summaries of behavioral economics frameworks (Kahneman, Thaler), decision-making under uncertainty, and how these lenses illuminate social phenomena such as equity versus growth, competition versus cooperation.
-
-[Economics & Business Intelligence](/Synthesis/Economics/)
+I have identified opportunities for institutional effectiveness and policy enhancement through market research. I have compared trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
 
 </div>
 </details>
@@ -99,7 +75,7 @@ Exploring economic schools of thought — classical, Keynesian, behavioral, inst
 <!--- **Federal Reporting and Board of Trustees' Overview KPIs:** Conducting historical analysis and regression modeling for student admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes.-->
 
 {: .home-projects}
-### Please visit a repository of Linli's [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for more information.
+Visit [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for project details and code samples, or [Linli Shares Research](https://www.youtube.com/@LinliSharesResearch) for presentations and walkthroughs.
 
 ---
 
