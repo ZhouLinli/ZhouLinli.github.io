@@ -11,3 +11,17 @@
   mermaid.run({ querySelector: '.mermaid, code.language-mermaid' });
 </script>
 {% endif %}
+
+{% if page.url == "/" %}
+<script>
+  function openLinkedDetail() {
+    var target = document.getElementById(window.location.hash.slice(1));
+    if (target && target.matches('details.home-disclosure')) {
+      target.open = true;
+    }
+  }
+
+  window.addEventListener('hashchange', openLinkedDetail);
+  openLinkedDetail();
+</script>
+{% endif %}

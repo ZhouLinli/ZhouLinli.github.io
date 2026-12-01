@@ -29,11 +29,10 @@
             {% if link.children %}
               <!-- --------------------------------------------------------
                    Tab WITH subtabs → wrapped in .has-dropdown for CSS hook
-                   The <a> on the tab itself still navigates to link.url
-                   when clicked. The dropdown only appears on hover.
+                   The label has no destination. Hover or focus reveals the child links.
                    -------------------------------------------------------- -->
               <li class="masthead__menu-item has-dropdown">
-                <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
+                <a class="dropdown-trigger" tabindex="0" onclick="this.focus()">{{ link.title }}</a>
 
                 <!-- Dropdown subtab list — shown via CSS on :hover -->
                 <ul class="dropdown-menu">
