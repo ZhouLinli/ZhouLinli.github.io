@@ -1,6 +1,7 @@
 ---
 # Edit the homepage heading with title and update the bio and experience below. Change the sidebar profile in _config.yml. Keep permalink: / for the homepage.
 permalink: /
+share_image: /images/analytics-share.jpg
 title: "Analytics & Decision Support"
 excerpt: "About me"
 author_profile: true
@@ -10,7 +11,6 @@ redirect_from:
 ---
 
 <div class="home-bio" markdown="1">
-share_image: /images/analytics-share.jpg
 
 I’m an Institutional Research Analyst at Lasell University. I help campus leaders understand what drives student success and use evidence to improve programs and services.
 
