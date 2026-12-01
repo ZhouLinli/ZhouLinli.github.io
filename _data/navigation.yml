@@ -1,7 +1,7 @@
 # Edit the top menu here. title is the visible label. url points to the page permalink or a heading anchor.
 # Add submenu items under children. See the README for the page-to-file map.
 main:
-  - title: Research Skills & Analytics Methods
+  - title: Research Methods
     url: /Research/
     children:
       - title: Data Collection
@@ -10,7 +10,7 @@ main:
         url: /Research/Data-Visualization/
       - title: Analytics Methods
         url: /Research/Analytics-Methods/
-  - title: Professional Development & Business Decisions
+  - title: Careers & BI
     url: /Synthesis/
     children:
       - title: Economics & Business Intelligence
