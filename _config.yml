@@ -1,6 +1,8 @@
+# Edit these fields for your own site. See the README for the setup checklist.
 title: "Linli Zhou, PhD | Data Analyst"
 name: "Linli Zhou, PhD"
 description: "Institutional research, analytics methods, and practical tools for communicating data."
+# Use your own GitHub Pages address and repository. Keep baseurl empty for a username.github.io site.
 url: "https://zhoulinli.github.io"
 baseurl: ""
 repository: ZhouLinli/ZhouLinli.github.io
@@ -9,6 +11,7 @@ timezone: America/Los_Angeles
 words_per_minute: 160
 future: false
 
+# Controls the sidebar profile. Put the avatar file in images/ and use just its filename here.
 author:
   name: "Linli Zhou, PhD"
   avatar: headshot_side.jpeg
@@ -20,6 +23,7 @@ author:
   youtube: "@LinliSharesResearch"
   googlescholar: https://tinyurl.com/LinliScholar
 
+# Jekyll must include _pages even though the folder name starts with an underscore.
 include:
   - _pages
 exclude:

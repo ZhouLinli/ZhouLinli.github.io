@@ -1,5 +1,7 @@
 ---
+# Edit this article’s title and preview with title and excerpt. Its article_section places it in Data Collection. Keep the permalink when moving the file.
 layout: single
+article_section: data-collection
 mermaid: true
 title: "Building a LinkedIn Data Pipeline for Alumni Outcomes"
 permalink: /Research/Data-Collection/linkedin-alumni-pipeline/
