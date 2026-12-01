@@ -10,6 +10,7 @@ redirect_from:
 ---
 
 <div class="home-bio" markdown="1">
+share_image: /images/analytics-share.jpg
 
 I’m an Institutional Research Analyst at Lasell University. I help campus leaders understand what drives student success and use evidence to improve programs and services.
 
