@@ -1,6 +1,7 @@
 ---
 layout: single
-title: Tools I Built
+title: "Open-Source Tools"
+compact_title: true
 permalink: /tools/
 author_profile: true
 ---

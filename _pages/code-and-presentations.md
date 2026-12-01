@@ -1,11 +1,10 @@
 ---
 layout: single
-title: Code & Presentations
+title: "Analytics Projects & Presentations"
+compact_title: true
 permalink: /code-and-presentations/
 author_profile: true
 ---
-
-Code samples, research projects, and presentations from my analytics work.
 
 <section class="resource-section" aria-labelledby="data-projects" markdown="1">
 
