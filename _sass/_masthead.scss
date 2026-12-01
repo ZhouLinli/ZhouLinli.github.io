@@ -189,8 +189,8 @@
 }
 
 .greedy-nav .masthead__menu-item > .masthead-link--expertise {
-  color: #174a84;
-  background: #edf3fb;
+  color: $brand-gold;
+  background: $brand-gold-surface;
 }
 
 .greedy-nav .has-dropdown > .dropdown-trigger {
@@ -211,8 +211,8 @@
 }
 
 .greedy-nav .has-dropdown > .dropdown-trigger--tools {
-  color: #07564b;
-  background: #edf6f3;
+  color: $brand-blue;
+  background: $brand-blue-surface;
 }
 
 .greedy-nav .has-dropdown[open] > .dropdown-trigger::after {

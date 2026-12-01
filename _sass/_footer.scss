@@ -73,17 +73,17 @@
     border: 1px solid #cbd7e4;
     border-radius: 0.45rem;
     background-color: #fff;
-    color: #223c58;
+    color: $brand-blue;
     font: inherit;
     font-weight: 600;
     text-decoration: none;
 
     &:hover {
-      background-color: #edf3fb;
+      background-color: $brand-blue-surface;
     }
 
     &:focus-visible {
-      outline: 2px solid #223c58;
+      outline: 2px solid $brand-blue;
       outline-offset: 3px;
     }
   }
