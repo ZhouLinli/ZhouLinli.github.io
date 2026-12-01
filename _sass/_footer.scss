@@ -75,8 +75,7 @@
   }
 }
 
-.page__footer-contact a,
-.page__footer-home a {
+.page__footer-contact a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -99,10 +98,4 @@
     outline: 2px solid $brand-blue;
     outline-offset: 3px;
   }
-}
-
-.page__footer-home {
-  margin-top: 1rem;
-  font-size: 0.875rem;
-  line-height: 1.5;
 }

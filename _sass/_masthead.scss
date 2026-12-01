@@ -171,12 +171,12 @@
   gap: 0.5em;
   margin: 0;
   padding: 0.55em 0.85em;
-  border-radius: 0.45rem;
+  color: $brand-blue;
   font: 700 0.9rem/1.4 $sans-serif-narrow;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
 
-  &:hover {
-    box-shadow: 0 0 0 1px currentColor;
-  }
+  &:hover { text-decoration-line: underline; }
 
   &:focus-visible {
     outline: 2px solid currentColor;
@@ -188,23 +188,13 @@
   content: none;
 }
 
-.greedy-nav .masthead__menu-item > .masthead-link--brand {
-  color: #12304a;
-  font-weight: 650;
-}
-
-.greedy-nav .masthead__menu-item > .masthead-link--expertise {
-  color: $brand-gold;
-  background: $brand-gold-surface;
-}
-
-.greedy-nav .masthead__menu-item > .masthead-link--work {
-  color: $brand-blue;
-  background: $brand-blue-surface;
-}
-
 .greedy-nav .masthead-link[aria-current="page"] {
-  box-shadow: inset 0 -2px currentColor;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+}
+
+.greedy-nav .masthead-link--expertise[aria-current="page"] {
+  text-decoration-color: $brand-gold-edge;
 }
 
 .greedy-nav .has-dropdown > .dropdown-trigger {
@@ -266,7 +256,7 @@
     padding-left: 0;
   }
 
-  .greedy-nav .visible-links > .masthead__menu-item:nth-child(n + 3) {
+  .greedy-nav .visible-links > .masthead__menu-item:not(.masthead__menu-item--lg) + .masthead__menu-item {
     padding-left: 1rem;
   }
 }

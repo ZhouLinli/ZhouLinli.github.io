@@ -2,9 +2,7 @@ main:
   - title: "📊 Explore My Expertise"
     url: /Expertise/
     accent: expertise
-  - title: "Code & Presentations"
+  - title: "💻 Code & Presentations"
     url: /code-and-presentations/
-    accent: work
   - title: "🛠️ Tools I Built"
     url: /tools/
-    accent: work

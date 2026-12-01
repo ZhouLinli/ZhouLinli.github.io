@@ -2,25 +2,29 @@
 layout: single
 title: Code & Presentations
 permalink: /code-and-presentations/
-author_profile: false
-directory: true
+author_profile: true
 ---
 
-<ul class="resource-links">
-  <li id="data-projects">
-    <a href="https://github.com/ZhouLinli/RCodes4DataAnalytics">
-      <strong>Data Projects</strong> <span class="home-disclosure__separator" aria-hidden="true">｜</span>
-      <span class="home-disclosure__subtitle">Code samples &amp; research projects</span>
-      <span class="visually-hidden"> on GitHub</span>
-    </a>
-    <p>Examples from my work in data reporting, survey analysis, and program evaluation.</p>
-  </li>
-  <li id="linli-shares-research">
-    <a href="https://www.youtube.com/@LinliSharesResearch">
-      <strong>Linli Shares Research</strong> <span class="home-disclosure__separator" aria-hidden="true">｜</span>
-      <span class="home-disclosure__subtitle">Presentations &amp; walkthroughs</span>
-      <span class="visually-hidden"> on YouTube</span>
-    </a>
-    <p>Methods explainers and project walkthroughs on working with data and sharing findings.</p>
-  </li>
-</ul>
+Code samples, research projects, and presentations from my analytics work.
+
+<section class="resource-section" aria-labelledby="data-projects" markdown="1">
+
+## Analytics Projects
+{: #data-projects}
+
+See how I approach data reporting, survey analysis, and program evaluation. You can use these examples as a starting point and adapt the approaches to your own analytics projects.
+
+[Browse code examples on GitHub <span aria-hidden="true">↗</span>](https://github.com/ZhouLinli/RCodes4DataAnalytics){: .resource-section__link}
+
+</section>
+
+<section class="resource-section" aria-labelledby="linli-shares-research" markdown="1">
+
+## Presentations & Walkthroughs
+{: #linli-shares-research}
+
+On *Linli Shares Research*, I explain research methods, walk through analytics projects, and share how I communicate findings to colleagues. Browse the videos to see how these methods come together in practice.
+
+[Watch presentations and walkthroughs on YouTube <span aria-hidden="true">↗</span>](https://www.youtube.com/@LinliSharesResearch){: .resource-section__link}
+
+</section>

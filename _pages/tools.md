@@ -2,8 +2,7 @@
 layout: single
 title: Tools I Built
 permalink: /tools/
-author_profile: false
-directory: true
+author_profile: true
 ---
 
 <details class="home-disclosure" id="issuecraft">

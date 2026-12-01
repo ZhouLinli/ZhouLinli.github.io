@@ -48,15 +48,6 @@
   }
 }
 
-.page.page--expertise,
-.page.page--directory {
-  float: none;
-  width: 100%;
-  max-width: 48rem;
-  margin-inline: auto;
-  padding-inline: 0;
-}
-
 .page__title {
   margin-top: 0;
   line-height: 1;
@@ -649,29 +640,26 @@
 }
 
 
-.page__content .resource-links {
-  padding: 0;
-  list-style: none;
+.page__content .resource-section {
+  margin-top: 1.5rem;
 
-  li { margin-bottom: 1.25rem; }
-
-  a {
-    display: block;
-    padding: 0.7rem 1rem;
-    border-left: 0.32rem solid $brand-blue-edge;
-    border-radius: 0.4rem;
-    background: $brand-blue-surface;
-    color: $brand-blue;
-    text-decoration: none;
-
-    &:hover,
-    &:focus-visible {
-      background: $brand-blue-hover-surface;
-      text-decoration: underline;
-    }
+  & + .resource-section {
+    padding-top: 1.5rem;
+    border-top: 1px solid #c3d3e3;
   }
 
-  p { margin: 0.35rem 0 0 1rem; }
+  h2 {
+    margin: 0 0 0.65rem;
+    padding: 0;
+    border: 0;
+    color: $brand-blue;
+  }
+
+  .resource-section__link {
+    color: $brand-blue;
+    font-weight: 600;
+    text-underline-offset: 0.15em;
+  }
 }
 
 @media (max-width: 600px) {

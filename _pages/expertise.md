@@ -2,7 +2,7 @@
 layout: single
 title: Explore My Expertise
 permalink: /Expertise/
-author_profile: false
+author_profile: true
 external_articles:
   - title: "LLM-based AI for IR: Approaches and Strategies"
     date: "2025-06-06"
