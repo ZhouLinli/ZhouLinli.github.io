@@ -424,6 +424,12 @@
 }
 
 .page--home {
+  .page__title {
+    color: #12304a;
+    font-size: 1.4rem;
+    line-height: 1.2;
+  }
+
   .page__content {
     > p {
       max-width: 70ch;
@@ -642,17 +648,6 @@
   .expertise-article__body { padding: 0.85rem 0.9rem 0; }
 }
 
-.home-work-links {
-  display: grid;
-  gap: 0.5rem 1.25rem;
-  margin-bottom: 1rem;
-
-  @include breakpoint($medium) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  p { margin: 0; }
-}
 
 .page__content .resource-links {
   padding: 0;

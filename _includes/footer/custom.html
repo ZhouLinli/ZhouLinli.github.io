@@ -18,3 +18,9 @@
     </div>
   </section>
 {% endif %}
+
+{% if page.url != "/" %}
+  <div class="page__footer-home">
+    <a href="{{ '/' | relative_url }}"><span aria-hidden="true">←</span> Back to Home</a>
+  </div>
+{% endif %}

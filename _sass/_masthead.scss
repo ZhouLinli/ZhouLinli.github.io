@@ -188,6 +188,11 @@
   content: none;
 }
 
+.greedy-nav .masthead__menu-item > .masthead-link--brand {
+  color: #12304a;
+  font-weight: 650;
+}
+
 .greedy-nav .masthead__menu-item > .masthead-link--expertise {
   color: $brand-gold;
   background: $brand-gold-surface;
