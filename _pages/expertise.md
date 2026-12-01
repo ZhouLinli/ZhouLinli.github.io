@@ -44,3 +44,7 @@ Browse sample code and project examples from my institutional research work, inc
 Watch presentations, methods explainers, and project walkthroughs on how I work with data and communicate findings to colleagues.
 
 [Watch on YouTube](https://www.youtube.com/@LinliSharesResearch)
+
+---
+
+[← Back to Home]({{ '/' | relative_url }})
