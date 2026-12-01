@@ -152,6 +152,48 @@ include:
   - _pages
   - files
 exclude:
+  # Repository documentation and theme examples are kept out of the published site.
+  - AGENTS.md
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - README.md
+  - _0TABS-GUIDE.md
+  - _config.dev.yml
+  - Gemfile.lock
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - _pages/sampletab
+  - _pages/archive-layout-with-content.md
+  - _pages/cv.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/portfolio.html
+  - _pages/presentations.html
+  - _pages/publications.md
+  - _pages/talkmap.html
+  - _pages/teaching.html
+  - _pages/tab2_essay/2.1econ/0main_econ.html
+  - _pages/tab2_essay/2.1econ/0main_econ_files
+  - _pages/tab1_research/1.1collect/article-2.md
+  - _pages/tab1_research/1.1collect/article-3.md
+  - _pages/tab1_research/1.2viz/article-1.md
+  - _pages/tab1_research/1.2viz/article-2.md
+  - _pages/tab1_research/1.2viz/article-3.md
+  - _pages/tab1_research/1.3analytics/article-1.md
+  - _pages/tab1_research/1.3analytics/article-2.md
+  - _pages/tab1_research/1.3analytics/article-3.md
+  - _pages/tab2_essay/2.1econ/article-1.md
+  - _pages/tab2_essay/2.2ppdev/article-1.md
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -205,16 +247,16 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
