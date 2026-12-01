@@ -48,7 +48,8 @@
   }
 }
 
-.page.page--expertise {
+.page.page--expertise,
+.page.page--directory {
   float: none;
   width: 100%;
   max-width: 48rem;
@@ -511,7 +512,7 @@
   }
 }
 
-.page--home .home-disclosure {
+.home-disclosure {
   margin-bottom: 0.75rem;
   border: 1px solid $border-color;
   border-radius: 0.45rem;
@@ -535,11 +536,6 @@
   }
 
   &__subtitle { font-weight: 400; }
-
-  @media (max-width: 600px) {
-    &__separator { display: none; }
-    &__subtitle { display: block; }
-  }
 
   &__body {
     padding: 0.9rem 1rem 0;
@@ -568,7 +564,10 @@
     a { color: $brand-gold; }
   }
 
-  .home-disclosure > summary {
+}
+
+.home-disclosure {
+  > summary {
     display: flex;
     align-items: baseline;
     flex-wrap: wrap;
@@ -592,11 +591,11 @@
     &:hover { background-color: $brand-blue-hover-surface; }
   }
 
-  .home-disclosure[open] > summary::before { transform: rotate(45deg); }
+  &[open] > summary::before { transform: rotate(45deg); }
 
   @media (prefers-reduced-motion: reduce) {
-    .home-disclosure > summary,
-    .home-disclosure > summary::before { transition: none; }
+    > summary,
+    > summary::before { transition: none; }
   }
 }
 
@@ -641,9 +640,46 @@
   }
 
   .expertise-article__body { padding: 0.85rem 0.9rem 0; }
+}
 
-  .expertise-home-link {
-    color: $brand-blue;
-    font-weight: 400;
+.home-work-links {
+  display: grid;
+  gap: 0.5rem 1.25rem;
+  margin-bottom: 1rem;
+
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  p { margin: 0; }
+}
+
+.page__content .resource-links {
+  padding: 0;
+  list-style: none;
+
+  li { margin-bottom: 1.25rem; }
+
+  a {
+    display: block;
+    padding: 0.7rem 1rem;
+    border-left: 0.32rem solid $brand-blue-edge;
+    border-radius: 0.4rem;
+    background: $brand-blue-surface;
+    color: $brand-blue;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      background: $brand-blue-hover-surface;
+      text-decoration: underline;
+    }
+  }
+
+  p { margin: 0.35rem 0 0 1rem; }
+}
+
+@media (max-width: 600px) {
+  .home-disclosure__separator { display: none; }
+  .home-disclosure__subtitle { display: block; }
 }

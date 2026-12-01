@@ -9,9 +9,9 @@ This repository contains [Linli Zhou’s personal website](https://zhoulinli.git
 | Feature | What visitors see | How to use it |
 | --- | --- | --- |
 | Homepage and profile | A short bio, a headshot, and contact links | Edit the homepage in `_pages/home.md` and the sidebar profile under `author:` in `_config.yml`. |
-| Expandable experience and projects | Readers open the topics and tools they want to explore | Copy a `<details>` block in `_pages/home.md`. Give it a unique `id` and edit the heading, text, and links. |
-| Navigation and dropdowns | Direct links to pages and grouped links to projects | Edit `_data/navigation.yml`. A child URL such as `/#my-project` opens the matching homepage block. |
-| Expertise directory | Articles with clickable titles, excerpts, and optional topics, plus links to code and presentations | Add an article using either workflow below. Edit the resource links directly in `_pages/expertise.md`. |
+| Expandable experience and projects | Readers open the topics and tools they want to explore | Copy a `<details>` block in `_pages/home.md` for experience or `_pages/tools.md` for tools. Give it a unique `id` and edit the heading, text, and links. |
+| Navigation and dropdowns | Direct links to pages and grouped links to projects | Edit `_data/navigation.yml`. A link such as `/tools/#issuecraft` opens the matching tool. |
+| Expertise directory | Expandable article listings with excerpts and optional topics | Add an article using either workflow below. |
 | Standalone pages and rich articles | Pages for work such as teaching or publications, with optional images, diagrams, and equations | Add a page in `_pages/`. Use Markdown for images and code, `mermaid: true` for Mermaid diagrams, or `math: true` for equations. |
 | Site utilities | A feed, sitemap, tags, and a missing-page message | Update post tags or edit the pages under `_pages/site-utilities/`. Use `redirect_from` when an existing public URL changes. |
 
@@ -23,9 +23,9 @@ Click **Code → Download ZIP**, unzip it, and open the extracted folder in your
 
 - [ ] In `_config.yml`, replace `title`, `name`, and `description`. Set `url` to `https://YOUR-USERNAME.github.io` and `repository` to `YOUR-USERNAME/YOUR-USERNAME.github.io`. Leave `baseurl: ""` for this walkthrough.
 - [ ] In the same file, replace the `author:` fields for the sidebar. Remove contact fields you do not want to publish. Put your headshot in `images/` and set `author.avatar` to its exact filename.
-- [ ] In `_pages/home.md`, replace the page title, excerpt, bio, experience, and the example tool descriptions and links. Keep `permalink: /` for the homepage.
-- [ ] In `_data/navigation.yml`, change the labels and destinations. When you rename a homepage block's `id`, update its menu link. For example, `id="my-project"` pairs with `url: "/#my-project"`.
-- [ ] In `_pages/expertise.md`, replace the introduction and the GitHub and YouTube resource information. These are separate from the sidebar links. Review the older research and professional development pages too.
+- [ ] In `_pages/home.md`, replace the page title, excerpt, bio, experience, and links under **Explore my work**. Keep `permalink: /` for the homepage.
+- [ ] In `_data/navigation.yml`, change the labels and destinations. Match each menu URL to its page’s `permalink`.
+- [ ] In `_pages/expertise.md`, replace the introduction and external articles. In `_pages/code-and-presentations.md`, replace the resource links. In `_pages/tools.md`, replace the example tools. Review the older research and professional development pages too.
 - [ ] Replace or remove the example articles and any sample images you no longer use. Check for links to anything you remove. Keep the theme attribution and [LICENSE](LICENSE).
 - [ ] Create an empty **public** GitHub repository named `YOUR-USERNAME.github.io`, substituting your username.
 
@@ -99,10 +99,10 @@ For a dropdown, give the parent a label and put URLs on the child items. A homep
 main:
   - title: "📊 Explore My Expertise"
     url: /Expertise/
+  - title: "Code & Presentations"
+    url: /code-and-presentations/
   - title: "🛠️ Tools I Built"
-    children:
-      - title: IssueCraft
-        url: "/#issuecraft"
+    url: /tools/
 ```
 
 ## Preview on your computer
@@ -122,7 +122,7 @@ Open [localhost:4000](http://localhost:4000/). Restart the server after changing
 | --- | --- |
 | Change the browser title, search description, or public site address | [`_config.yml`](_config.yml) → `title`, `description`, `url`, and `repository` |
 | Change the homepage heading, bio, or project links | [`_pages/home.md`](_pages/home.md) → `title` at the top and Markdown below |
-| Add or update a tool on the homepage | [`_pages/home.md`](_pages/home.md) → edit the **Tools I Built** section. For a new tool, copy one `<details>` block and replace its title, description, and links. Update the **Tools I Built** submenu in [`_data/navigation.yml`](_data/navigation.yml) to point to the new block’s `id`. |
+| Add or update a tool | [`_pages/tools.md`](_pages/tools.md) → copy or edit a `<details>` block with a unique `id`, a title, a description, and links. |
 | Change the sidebar name, role, email, or social links | [`_config.yml`](_config.yml) → the `author:` block |
 | Replace the headshot | Add your file to [`images/`](images/) and set `author.avatar` in [`_config.yml`](_config.yml) to its filename |
 | Rename, reorder, or add a menu item | [`_data/navigation.yml`](_data/navigation.yml) → use `children` for a dropdown and put each destination on a child’s `url` |
@@ -135,7 +135,9 @@ Open [localhost:4000](http://localhost:4000/). Restart the server after changing
 | Page | Public path | Source |
 | --- | --- | --- |
 | Homepage | `/` | [`_pages/home.md`](_pages/home.md) |
-| Expertise articles and resources | `/Expertise/` | [`_pages/expertise.md`](_pages/expertise.md) |
+| Expertise articles | `/Expertise/` | [`_pages/expertise.md`](_pages/expertise.md) |
+| Code & Presentations | `/code-and-presentations/` | [`_pages/code-and-presentations.md`](_pages/code-and-presentations.md) |
+| Tools I Built | `/tools/` | [`_pages/tools.md`](_pages/tools.md) |
 | Research overview (legacy address) | `/Research/` | [`_pages/research/overview.md`](_pages/research/overview.md) |
 | Data Collection | `/Research/Data-Collection/` | [`_pages/research/data-collection.md`](_pages/research/data-collection.md) |
 | Data Visualization | `/Research/Data-Visualization/` | [`_pages/research/data-visualization.md`](_pages/research/data-visualization.md) |
@@ -167,7 +169,7 @@ The `permalink` field in each page sets its public URL. For example, the Profess
 
 **I already have a `YOUR-USERNAME.github.io` repository. Where should this go?** Use the existing repository. Try the changes on a feature branch and review the diff before updating your publishing branch. Run `git status -sb` before committing and use your existing Git remote.
 
-**Why does clicking a tool fail to open the right homepage block?** Check that the portion after `#` in `_data/navigation.yml` matches the block's `id` exactly. Use a distinct ID for each block.
+**How do I link to an individual tool?** Add its `id` to the Tools URL. For example, `/tools/#issuecraft` opens IssueCraft. Keep the ID stable when editing the tool’s title.
 
 **Why do links or images break under `YOUR-USERNAME.github.io/REPO/`?** The walkthrough uses a user site at the domain root. A project site needs `baseurl: "/REPO"`. Review root-relative links and image references and use Jekyll's `relative_url` filter where appropriate. Check the rendered site under the project path.
 

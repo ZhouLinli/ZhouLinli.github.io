@@ -1,14 +1,10 @@
-# Parent labels open dropdowns. Each child URL points to a page or homepage detail.
 main:
   - title: "📊 Explore My Expertise"
     url: /Expertise/
     accent: expertise
+  - title: "Code & Presentations"
+    url: /code-and-presentations/
+    accent: work
   - title: "🛠️ Tools I Built"
-    accent: tools
-    children:
-      - title: IssueCraft
-        description: "Articles + photos → magazine 📖"
-        url: "/#issuecraft"
-      - title: Narration Studio
-        description: "Script + your voice → audio 🎙️"
-        url: "/#narration-studio"
+    url: /tools/
+    accent: work
