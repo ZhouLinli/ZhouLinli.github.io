@@ -22,6 +22,9 @@ Beyond her role as a skilled and passionate researcher, Linli is also an educato
 ---
 
 ## Research & Analytics Experience
+{: #research--analytics-experience}
+
+My work in institutional research spans survey design, statistical analysis, and program evaluation. I share the methods I use and what I’ve learned about communicating data and supporting decisions.
 
 Linli's recent portfolio showcases a wide array of accomplishments, including:
 
@@ -40,6 +43,9 @@ Linli's recent portfolio showcases a wide array of accomplishments, including:
 <!--- **Federal Reporting and Board of Trustees' Overview KPIs:** Conducting historical analysis and regression modeling for student admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes.-->
   
 - **Strategic Planning**: Identifying opportunities for institutional effectiveness and policy enhancement through market research. This includes comparing trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
+
+- [Research & Analytics]({{ "/Research/" | relative_url }})
+- [Professional Practice & BI]({{ "/Synthesis/" | relative_url }})
 
 {: .home-projects}
 ### Please visit a repository of Linli's [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for more information.
