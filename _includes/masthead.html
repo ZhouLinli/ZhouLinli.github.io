@@ -7,9 +7,9 @@
         <button type="button" aria-label="More navigation links" aria-controls="overflow-navigation" aria-expanded="false"><span class="navicon"></span></button>
         <ul class="visible-links">
 
-          <!-- Site title / home link — always shown on the left -->
+          <!-- Keep the home link first so it stays visible on small screens. -->
           <li class="masthead__menu-item masthead__menu-item--lg">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
+            <a class="masthead-link" href="{{ base_path }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
           </li>
 
           <!-- ============================================================
@@ -54,7 +54,7 @@
                    Tab WITHOUT subtabs → plain link, no dropdown
                    -------------------------------------------------------- -->
               <li class="masthead__menu-item">
-                <a{% if link.accent %} class="masthead-link--{{ link.accent }}"{% endif %} href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
+                <a class="masthead-link{% if link.accent %} masthead-link--{{ link.accent }}{% endif %}" href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
               </li>
 
             {% endif %}

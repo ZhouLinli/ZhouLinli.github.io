@@ -41,9 +41,19 @@
 </script>
 {% endif %}
 
-{% if page.url == "/" %}
+{% if page.url == "/" or page.url == "/tools/" or page.url == "/Expertise/" %}
 <script>
   function openLinkedDetail(hash) {
+    {% if page.url == "/" %}
+    if (['#issuecraft', '#narration-studio', '#tools-i-built'].includes(hash)) {
+      window.location.replace({{ '/tools/' | relative_url | jsonify }} + (hash === '#tools-i-built' ? '' : hash));
+      return;
+    }
+    {% elsif page.url == "/Expertise/" %}
+    if (['#code--presentations', '#data-projects', '#linli-shares-research'].includes(hash)) {
+      window.location.replace({{ '/code-and-presentations/' | relative_url | jsonify }} + (hash === '#code--presentations' ? '' : hash));
+    }
+    {% endif %}
     var target = document.getElementById(hash.slice(1));
     var detail = target && target.closest('details.home-disclosure');
     if (detail) {
