@@ -1,5 +1,34 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 
+<script>
+  var siteNav = document.getElementById('site-nav');
+  var overflowToggle = siteNav.querySelector(':scope > button');
+  var overflowLinks = siteNav.querySelector('.hidden-links');
+
+  function syncOverflowState() {
+    overflowToggle.setAttribute('aria-expanded', String(!overflowLinks.classList.contains('hidden')));
+  }
+
+  syncOverflowState();
+  new MutationObserver(syncOverflowState).observe(overflowLinks, { attributes: true, attributeFilter: ['class'] });
+
+  document.addEventListener('click', function (event) {
+    siteNav.querySelectorAll('details.has-dropdown[open]').forEach(function (menu) {
+      if (!menu.contains(event.target) || event.target.closest('.dropdown-menu a')) {
+        menu.open = false;
+      }
+    });
+  });
+
+  siteNav.addEventListener('keydown', function (event) {
+    var menu = event.target.closest('details.has-dropdown[open]');
+    if (event.key === 'Escape' && menu) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
+</script>
+
 {% if page.mermaid %}
 <!-- Mermaid: renders <pre class="mermaid"> and ```mermaid fenced code blocks -->
 <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
@@ -25,7 +54,7 @@
     openLinkedDetail(window.location.hash);
   });
 
-  document.getElementById('site-nav').addEventListener('click', function (event) {
+  siteNav.addEventListener('click', function (event) {
     var link = event.target.closest('.dropdown-menu a');
     if (link && link.origin === window.location.origin &&
         link.pathname === window.location.pathname && link.hash) {

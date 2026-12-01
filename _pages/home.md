@@ -4,33 +4,27 @@ permalink: /
 title: "Linli Zhou: Empowering Decisions through Data Insights"
 excerpt: "About me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Linli Zhou is an Institutional Research (IR) Analyst at Lasell University, holding a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her expertise spans statistical modeling, data visualization, data management, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
+I’m an Institutional Research (IR) Analyst at Lasell University with a PhD in Social Science and Comparative Education from UCLA. I use statistical modeling, data visualization, and mixed-methods research to study student success, evaluate programs, and inform institutional planning.
 
-Linli is also an open-source tool developer. She builds tools for work she’s done herself, from assembling an association magazine to recording walkthroughs for reports and presentations.
-
-Driven by a deep passion for data research, Linli eagerly explores innovative ways to automate data reporting with accessible data visualizations, and integrate cutting-edge data modeling techniques into analytics. Her ultimate goal is to empower higher education leaders and campus partners to support student success more effectively.
-
-Beyond her role as a skilled and passionate researcher, Linli is also an educator adept at teaching and sharing research methodology. She leads professional development initiatives for the IR community, and was honored with [the inaugural "Rising Star Award"](https://www.airweb.org/resources/awards-scholarships/awards/Rising-Star) from the Association of Institutional Research (AIR) in 2024. 
-
-<!--- serving as the elected Member-at-Large for the Overseas Chinese Association of Institutional Research (OCAIR) and on the conference planning committee for the North East Association of Institutional Research (NEAIR) -->
+I automate recurring reports, teach research methods, and build open-source tools for work I’ve done myself, from assembling a magazine to recording a report walkthrough. In 2024, the Association for Institutional Research (AIR) named me its inaugural [Rising Star Award recipient](https://www.airweb.org/resources/awards-scholarships/awards/Rising-Star).
 
 ---
 
-## Analytics & BI Experience
+## Analytics & Business Intelligence Experience
 {: #research--analytics-experience}
 
-My work in institutional research spans survey design, statistical analysis, and program evaluation. I share the methods I use and what I’ve learned about communicating data and supporting decisions.
+I design surveys, analyze student outcomes, and evaluate programs. I also use reporting and peer benchmarking to help campus leaders track enrollment, retention, and graduation trends and make planning decisions.
 
 <details class="home-disclosure" id="analytics-methods">
 <summary>Analytics Methods &amp; Professional Practices</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have developed data models to enhance student success programs across academic, social, and career outcomes, and improving institutional effectiveness in enrollment, retention, and graduation rates.
+I build statistical models to study academic, social, and career outcomes. I use the results to inform student success programs and planning around enrollment, retention, and graduation.
 
 </div>
 </details>
@@ -39,7 +33,7 @@ I have developed data models to enhance student success programs across academic
 <summary>Data Management and Visualization</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have cultivated a culture of data quality assurance by implementing best practices for ensuring data cleanliness, improving efficiency and consistency with SQL, R, and Python, and presenting data through compelling visualizations.
+I use SQL, R, and Python to check data quality and make reporting more consistent. I turn the results into visualizations that campus partners can use to see trends and investigate changes.
 
 </div>
 </details>
@@ -48,7 +42,7 @@ I have cultivated a culture of data quality assurance by implementing best pract
 <summary>Survey and Mixed-Methods Research</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have collaborated with offices and service providers to develop surveys and focus groups that address their improvement needs. I have also assessed student needs and evaluated interventions and high-impact practices.
+I work with campus offices to design surveys and focus groups. I use the findings to assess student needs and evaluate interventions and high-impact practices.
 
 </div>
 </details>
@@ -57,7 +51,7 @@ I have collaborated with offices and service providers to develop surveys and fo
 <summary>Program Assessment and Evaluation</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have evaluated policies (e.g., financial aid strategies) and reviewed programs at various levels—including students, faculty, courses, and services—to optimize resource allocation, budgeting, and planning.
+I evaluate policies such as financial aid strategies and review programs using data on students, faculty, courses, and services. These reviews inform resource allocation, budgeting, and planning.
 
 </div>
 </details>
@@ -66,7 +60,7 @@ I have evaluated policies (e.g., financial aid strategies) and reviewed programs
 <summary>Strategic Planning &amp; Business Intelligence</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have used market research and peer benchmarking to identify performance gaps, track institutional trends, and help leaders set planning priorities. I have compared trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
+I use market research and peer benchmarking to identify performance gaps and help leaders set planning priorities. For example, I compare institutional trends and outcomes using federal higher education data, national surveys, National Student Clearinghouse records, and data collected from public websites.
 
 </div>
 </details>

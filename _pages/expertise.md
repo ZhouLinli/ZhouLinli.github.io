@@ -20,13 +20,12 @@ I share how I collect and analyze data, build tools, and communicate findings th
 {% for entry in sorted_articles %}
 {% assign article_index = entry | split: ':' | last | plus: 0 %}
 {% assign article = articles[article_index] %}
-### {{ article.title }}
+### [{{ article.title }}]({{ article.url | relative_url }})
 
 {% if article.expertise_topic %}**{{ article.expertise_topic }}**{% endif %}
 
 {{ article.excerpt | strip_html }}
 
-[Read the article]({{ article.url | relative_url }}){: aria-label="Read {{ article.title | escape }}"}
 {% endfor %}
 
 ---

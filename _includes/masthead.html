@@ -4,7 +4,7 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
+        <button type="button" aria-label="More navigation links" aria-controls="overflow-navigation" aria-expanded="false"><span class="navicon"></span></button>
         <ul class="visible-links">
 
           <!-- Site title / home link — always shown on the left -->
@@ -14,9 +14,7 @@
 
           <!-- ============================================================
                TOP-LEVEL TABS
-               Each tab comes from site.data.navigation.main (navigation.yml).
-               If a tab has "children", a dropdown appears on hover.
-               If no "children" key, clicking the tab goes straight to its URL.
+               Each tab comes from navigation.yml. Tabs with children use a disclosure.
                ============================================================ -->
           {% for link in site.data.navigation.main %}
 
@@ -27,28 +25,20 @@
             {% endif %}
 
             {% if link.children %}
-              <!-- --------------------------------------------------------
-                   Tab WITH subtabs → wrapped in .has-dropdown for CSS hook
-                   The label has no destination. Hover or focus reveals the child links.
-                   -------------------------------------------------------- -->
-              <li class="masthead__menu-item has-dropdown">
-                <a class="dropdown-trigger{% if link.accent %} dropdown-trigger--{{ link.accent }}{% endif %}" tabindex="0" onclick="this.focus()">{{ link.title }}</a>
-
-                <!-- Dropdown subtab list — shown via CSS on :hover -->
-                <ul class="dropdown-menu">
-                  {% for child in link.children %}
-                    {% if child.url contains 'http' %}
-                      {% assign child_domain = '' %}
-                    {% else %}
-                      {% assign child_domain = base_path %}
-                    {% endif %}
-                    <li>
-                      <a href="{{ child_domain }}{{ child.url }}">{{ child.title }}</a>
-                    </li>
-                  {% endfor %}
-                </ul>
-                <!-- /dropdown subtab list -->
-
+              <li class="masthead__menu-item">
+                <details class="has-dropdown">
+                  <summary class="dropdown-trigger{% if link.accent %} dropdown-trigger--{{ link.accent }}{% endif %}">{{ link.title }}</summary>
+                  <ul class="dropdown-menu">
+                    {% for child in link.children %}
+                      {% if child.url contains 'http' %}
+                        {% assign child_domain = '' %}
+                      {% else %}
+                        {% assign child_domain = base_path %}
+                      {% endif %}
+                      <li><a href="{{ child_domain }}{{ child.url }}">{{ child.title }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </details>
               </li>
 
             {% else %}
@@ -66,7 +56,7 @@
         </ul><!-- /visible-links -->
 
         <!-- Hidden links (overflow items shown by greedy-nav JS on small screens) -->
-        <ul class="hidden-links hidden"></ul>
+        <ul id="overflow-navigation" class="hidden-links hidden"></ul>
 
       </nav>
     </div>
