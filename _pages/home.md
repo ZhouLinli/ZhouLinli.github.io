@@ -9,9 +9,22 @@ redirect_from:
   - /about.html
 ---
 
-I’m an Institutional Research (IR) Analyst at Lasell University with a PhD in Social Science and Comparative Education from UCLA. I use statistical modeling, data visualization, and mixed-methods research to study student success, evaluate programs, and inform institutional planning.
+<div class="home-bio" markdown="1">
 
-I automate recurring reports, teach research methods, and build open-source tools for work I’ve done myself, from assembling a magazine to recording a report walkthrough. In 2024, the Association for Institutional Research (AIR) named me its inaugural [Rising Star Award recipient](https://www.airweb.org/resources/awards-scholarships/awards/Rising-Star).
+**Institutional research.** Linli Zhou is an Institutional Research (IR) Analyst at Lasell University and holds a Ph.D. in Social Science and Comparative Education from the University of California, Los Angeles (UCLA). Her work spans statistical modeling, data visualization, data management, and mixed-methods research, with a focus on student success, program evaluation, and institutional strategy in higher education.
+
+**Open-source tools.** Linli builds tools for work she’s done herself, from assembling an association magazine to recording walkthroughs for reports and presentations.
+
+**Reporting and student success.** Linli explores ways to automate reporting, make data visualizations more accessible, and incorporate new modeling techniques into analytics. She does this work to help higher education leaders and campus partners support student success.
+
+**Teaching and professional development.** Linli teaches and shares research methods and leads professional development initiatives for the institutional research community.
+
+</div>
+
+{: .home-award}
+🌟 **[AIR Rising Star Award, 2024](https://www.airweb.org/resources/awards-scholarships/awards/Rising-Star)** · Inaugural award from the Association for Institutional Research.
+
+<!--- serving as the elected Member-at-Large for the Overseas Chinese Association of Institutional Research (OCAIR) and on the conference planning committee for the North East Association of Institutional Research (NEAIR) -->
 
 ---
 
@@ -24,7 +37,9 @@ I design surveys, analyze student outcomes, and evaluate programs. I also use re
 <summary>Analytics Methods &amp; Professional Practices</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I build statistical models to study academic, social, and career outcomes. I use the results to inform student success programs and planning around enrollment, retention, and graduation.
+I’ve developed data models to help strengthen student success programs across academic, social, and career outcomes. The questions I work on include how institutions enroll students, support their progress, and help them graduate.
+
+For federal reporting and the Board of Trustees’ review of key performance indicators, I’ve conducted historical analyses and built regression models. That work covers admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes. I use the findings to inform decisions about enrollment, retention, and graduation.
 
 </div>
 </details>
@@ -42,7 +57,9 @@ I use SQL, R, and Python to check data quality and make reporting more consisten
 <summary>Survey and Mixed-Methods Research</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I work with campus offices to design surveys and focus groups. I use the findings to assess student needs and evaluate interventions and high-impact practices.
+When a campus office or service provider has a question, I work with them to decide what we need to learn and design surveys and focus groups around it.
+
+I’ve used that research to assess student needs, evaluate interventions and high-impact practices, and identify where campus services can improve.
 
 </div>
 </details>
@@ -51,7 +68,9 @@ I work with campus offices to design surveys and focus groups. I use the finding
 <summary>Program Assessment and Evaluation</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I evaluate policies such as financial aid strategies and review programs using data on students, faculty, courses, and services. These reviews inform resource allocation, budgeting, and planning.
+My evaluation work has included reviewing financial aid strategies and assessing programs at several levels, from students and faculty to courses and services.
+
+I bring those reviews into discussions about resource allocation, budgeting, and planning. The findings give teams a basis for deciding where to direct resources and what to prioritize.
 
 </div>
 </details>
@@ -60,13 +79,12 @@ I evaluate policies such as financial aid strategies and review programs using d
 <summary>Strategic Planning &amp; Business Intelligence</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I use market research and peer benchmarking to identify performance gaps and help leaders set planning priorities. For example, I compare institutional trends and outcomes using federal higher education data, national surveys, National Student Clearinghouse records, and data collected from public websites.
+I use market research and peer benchmarking to identify performance gaps, track trends, and help leaders set planning priorities. To compare peer institutions’ trends and outcomes, I’ve drawn on the National Center for Education Statistics, IPEDS, NSSE, the National Student Clearinghouse, and web-scraped data.
+
+Within the institution, I’ve analyzed faculty workload and performance and studied how students move through programs. This work has helped inform decisions about which programs to launch or discontinue.
 
 </div>
 </details>
-
-<!--- - **University Strategic Planning:** Analyzing faculty([dashboard](https://ym205k-linli.shinyapps.io/FacultyTenureAnalysis/)) workload and performance, strategically discontinuing or launching programs, and studying student flows.-->
-<!--- **Federal Reporting and Board of Trustees' Overview KPIs:** Conducting historical analysis and regression modeling for student admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes.-->
 
 ---
 
