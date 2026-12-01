@@ -54,104 +54,57 @@
 
 
 
-/* ==========================================================================
-   DROPDOWN SUBTAB MENU
-   Triggered when a .masthead__menu-item has the class "has-dropdown".
-   The .dropdown-menu is hidden by default and revealed on :hover.
-   ========================================================================== */
+.greedy-nav > button {
+  .navicon {
+    display: block;
+  }
 
-/*
-  .has-dropdown — wrapper for a tab that has subtabs.
-  position: relative lets the absolute dropdown anchor to this element.
-*/
+  &:focus-visible {
+    outline: 2px solid $masthead-link-color;
+    outline-offset: 2px;
+  }
+}
+
 .has-dropdown {
-  position: relative; /* anchor point for the dropdown below */
+  position: relative;
 
-  /*
-    Hide the dropdown by default.
-    Uses visibility + opacity instead of display:none so CSS transitions work.
-  */
   .dropdown-menu {
-    visibility: hidden;
-    opacity: 0;
-    pointer-events: none;              /* not clickable while hidden */
-
-    /* Position the dropdown directly below the parent tab */
     position: absolute;
-    top: 100%;                         /* flush below the tab */
-    left: 0;
+    top: 100%;
+    right: 0;
     margin: 0;
-    padding: 5px 0;
-    min-width: 180px;                  /* minimum dropdown width — adjust freely */
+    padding: 0.25rem 0;
+    min-width: 180px;
     list-style: none;
     background: #fff;
     border: 1px solid $border-color;
     border-radius: $border-radius;
     box-shadow: 0 4px 12px rgba(#000, 0.12);
-    z-index: 100;                      /* sit above page content */
+    z-index: 100;
 
-    /* Smooth fade-in transition */
-    transition: opacity 0.18s ease, visibility 0.18s ease;
-
-    /* Each subtab row */
-    li {
-      display: block;
-      border-bottom: 1px solid $light-gray;
-
-      &:last-child {
-        border-bottom: none;
-      }
-    }
-
-    /* Subtab link styling */
     a {
-      display: block;
-      margin: 0;
-      padding: 9px 18px;
-      white-space: nowrap;
-      font-size: $type-size-6;         /* slightly smaller than main tabs */
-      color: $masthead-link-color;
-      text-decoration: none;
+      padding: 0.5rem 0.9rem;
+      font-size: $type-size-6;
+      white-space: normal;
 
-      &:hover {
-        color: $masthead-link-color-hover;
-        background: mix(#fff, $primary-color, 80%); /* subtle hover tint */
+      &:hover,
+      &:focus-visible {
+        background: mix(#fff, $primary-color, 80%);
       }
     }
-  }
-
-  /*
-    Show the dropdown when the parent tab is hovered.
-    Also covers keyboard focus-within so it works without a mouse.
-  */
-  &:hover .dropdown-menu,
-  &:focus-within .dropdown-menu {
-    visibility: visible;
-    opacity: 1;
-    pointer-events: auto;
   }
 }
-/* /DROPDOWN SUBTAB MENU */
 
 .greedy-nav .dropdown-trigger {
-  cursor: default;
-}
-
-.greedy-nav .has-dropdown .dropdown-menu a {
-  white-space: normal;
+  cursor: pointer;
+  color: $masthead-link-color;
 }
 
 .greedy-nav .hidden-links .dropdown-menu {
   position: static;
   min-width: 0;
-  display: none;
   border: 0;
   box-shadow: none;
-}
-
-.greedy-nav .hidden-links .has-dropdown:hover .dropdown-menu,
-.greedy-nav .hidden-links .has-dropdown:focus-within .dropdown-menu {
-  display: block;
 }
 
 .greedy-nav .has-dropdown .dropdown-menu > li {
@@ -172,7 +125,7 @@
   content: none;
 }
 
-.greedy-nav .masthead__menu-item > .dropdown-trigger,
+.greedy-nav .has-dropdown > .dropdown-trigger,
 .greedy-nav .masthead__menu-item > .masthead-link--expertise {
   margin: 0.2rem 0.35rem;
   padding: 0.45rem 0.7rem;

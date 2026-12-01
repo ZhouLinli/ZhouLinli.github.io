@@ -4,7 +4,7 @@ permalink: /
 title: "Linli Zhou: Empowering Decisions through Data Insights"
 excerpt: "About me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -28,10 +28,10 @@ redirect_from:
 
 ---
 
-## Analytics & BI Experience
+## Analytics & Business Intelligence Experience
 {: #research--analytics-experience}
 
-My work in institutional research spans survey design, statistical analysis, and program evaluation. I share the methods I use and what I’ve learned about communicating data and supporting decisions.
+I design surveys, analyze student outcomes, and evaluate programs. I also use reporting and peer benchmarking to help campus leaders track enrollment, retention, and graduation trends and make planning decisions.
 
 <details class="home-disclosure" id="analytics-methods">
 <summary>Analytics Methods &amp; Professional Practices</summary>
@@ -48,9 +48,7 @@ For federal reporting and the Board of Trustees’ review of key performance ind
 <summary>Data Management and Visualization</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I start by putting practices in place to keep institutional data clean and consistent. Using SQL, R, and Python, I’ve made these workflows more efficient and repeatable.
-
-Once the data are ready, I turn the results into visualizations. That gives colleagues a way to see the findings and interpret them in the context of their work.
+I use SQL, R, and Python to check data quality and make reporting more consistent. I turn the results into visualizations that campus partners can use to see trends and investigate changes.
 
 </div>
 </details>
