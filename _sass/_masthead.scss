@@ -132,3 +132,24 @@
   }
 }
 /* /DROPDOWN SUBTAB MENU */
+
+.greedy-nav .dropdown-trigger {
+  cursor: default;
+}
+
+.greedy-nav .has-dropdown .dropdown-menu a {
+  white-space: normal;
+}
+
+.greedy-nav .hidden-links .dropdown-menu {
+  position: static;
+  min-width: 0;
+  display: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.greedy-nav .hidden-links .has-dropdown:hover .dropdown-menu,
+.greedy-nav .hidden-links .has-dropdown:focus-within .dropdown-menu {
+  display: block;
+}

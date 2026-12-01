@@ -1,15 +1,18 @@
-# Edit the top menu here. title is the visible label. url points to the page permalink or a heading anchor.
-# Add submenu items under children. See the README for the page-to-file map.
+# Parent labels open dropdowns. Each child URL points to a page or homepage detail.
 main:
-  - title: Expertise
-    url: "/#research--analytics-experience"
+  - title: Explore My Expertise
     children:
-      - title: Research & Analytics
-        url: /Research/
-      - title: Professional Practice & BI
-        url: /Synthesis/
+      - title: Analytics Methods & Professional Practices
+        url: /Research/Analytics-Methods/
+      - title: Data Management and Visualization
+        url: /Research/Data-Visualization/
+      - title: Survey and Mixed-Methods Research
+        url: /Research/Data-Collection/
+      - title: Program Assessment and Evaluation
+        url: "/#program-assessment-and-evaluation"
+      - title: Strategic Planning & Business Intelligence
+        url: /Synthesis/Economics/
   - title: Tools I Built
-    url: "/#tools-i-built"
     children:
       - title: IssueCraft
         url: "/#issuecraft"
