@@ -151,6 +151,24 @@
 
   button {
     margin-bottom: 0;
+    padding-inline: 0.7em;
+
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 0.42em;
+      height: 0.42em;
+      margin-inline-start: 0.45em;
+      border-right: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+      vertical-align: 0.15em;
+      transform: rotate(45deg);
+    }
+
+    &[aria-expanded="true"]::after {
+      vertical-align: -0.05em;
+      transform: rotate(225deg);
+    }
 
     @include breakpoint($large) {
       display: none;
