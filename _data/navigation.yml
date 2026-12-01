@@ -1,21 +1,9 @@
 # Parent labels open dropdowns. Each child URL points to a page or homepage detail.
 main:
-  - title: Explore My Expertise
+  - title: "📊 Explore My Expertise"
+    url: /Expertise/
     accent: expertise
-    children:
-      - title: Analytics Methods & Professional Practices
-        url: "/#analytics-methods"
-      - title: Data Management and Visualization
-        url: "/#data-management-and-visualization"
-      - title: Survey and Mixed-Methods Research
-        url: /Research/Data-Collection/
-      - title: Program Assessment and Evaluation
-        url: "/#program-assessment-and-evaluation"
-      - title: Strategic Planning & Business Intelligence
-        url: "/#strategic-planning-and-business-intelligence"
-      - title: Professional & Personal Development
-        url: /Synthesis/Development/
-  - title: Tools I Built
+  - title: "🛠️ Tools I Built"
     accent: tools
     children:
       - title: IssueCraft

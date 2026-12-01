@@ -66,16 +66,13 @@ I have evaluated policies (e.g., financial aid strategies) and reviewed programs
 <summary>Strategic Planning &amp; Business Intelligence</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have identified opportunities for institutional effectiveness and policy enhancement through market research. I have compared trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
+I have used market research and peer benchmarking to identify performance gaps, track institutional trends, and help leaders set planning priorities. I have compared trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
 
 </div>
 </details>
 
 <!--- - **University Strategic Planning:** Analyzing faculty([dashboard](https://ym205k-linli.shinyapps.io/FacultyTenureAnalysis/)) workload and performance, strategically discontinuing or launching programs, and studying student flows.-->
 <!--- **Federal Reporting and Board of Trustees' Overview KPIs:** Conducting historical analysis and regression modeling for student admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes.-->
-
-{: .home-projects}
-Visit [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for project details and code samples, or [Linli Shares Research](https://www.youtube.com/@LinliSharesResearch) for presentations and walkthroughs.
 
 ---
 
