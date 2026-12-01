@@ -30,7 +30,9 @@ My work in institutional research spans survey design, statistical analysis, and
 <summary>Analytics Methods &amp; Professional Practices</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have developed data models to enhance student success programs across academic, social, and career outcomes, and improving institutional effectiveness in enrollment, retention, and graduation rates.
+I have developed data models to strengthen student success programs across academic, social, and career outcomes.
+
+I have conducted historical analyses and built regression models to support federal reporting and the Board of Trustees’ overview of key performance indicators. That work covers admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes. I use these analyses to support decisions about enrollment, retention, and graduation.
 
 </div>
 </details>
@@ -39,7 +41,9 @@ I have developed data models to enhance student success programs across academic
 <summary>Data Management and Visualization</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have cultivated a culture of data quality assurance by implementing best practices for ensuring data cleanliness, improving efficiency and consistency with SQL, R, and Python, and presenting data through compelling visualizations.
+I have implemented data quality practices to keep institutional data clean and consistent. I have used SQL, R, and Python to make these workflows more efficient and repeatable.
+
+I have presented the resulting data through visualizations so colleagues can see and interpret the findings.
 
 </div>
 </details>
@@ -48,7 +52,9 @@ I have cultivated a culture of data quality assurance by implementing best pract
 <summary>Survey and Mixed-Methods Research</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have collaborated with offices and service providers to develop surveys and focus groups that address their improvement needs. I have also assessed student needs and evaluated interventions and high-impact practices.
+I have worked with campus offices and service providers to design surveys and focus groups around the questions they need to answer.
+
+I have used that work to assess student needs, evaluate interventions and high-impact practices, and identify where services can improve.
 
 </div>
 </details>
@@ -57,7 +63,9 @@ I have collaborated with offices and service providers to develop surveys and fo
 <summary>Program Assessment and Evaluation</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have evaluated policies (e.g., financial aid strategies) and reviewed programs at various levels—including students, faculty, courses, and services—to optimize resource allocation, budgeting, and planning.
+I have evaluated policies such as financial aid strategies and reviewed programs at multiple levels, including students, faculty, courses, and services.
+
+I have used those reviews to inform resource allocation, budgeting, and planning.
 
 </div>
 </details>
@@ -66,13 +74,12 @@ I have evaluated policies (e.g., financial aid strategies) and reviewed programs
 <summary>Strategic Planning &amp; Business Intelligence</summary>
 <div class="home-disclosure__body" markdown="1">
 
-I have used market research and peer benchmarking to identify performance gaps, track institutional trends, and help leaders set planning priorities. I have compared trends and outcomes of peer institutions using national databases (e.g., National Center for Education Statistics, IPEDS, NSSE, National Student Clearinghouse) and web-scraped data.
+I have used market research and peer benchmarking to identify performance gaps, track institutional trends, and help leaders set planning priorities. I have compared peer institutions’ trends and outcomes using the National Center for Education Statistics, IPEDS, NSSE, the National Student Clearinghouse, and web-scraped data.
+
+I have analyzed faculty workload and performance, studied student flows, and supported planning decisions about which programs to launch or discontinue.
 
 </div>
 </details>
-
-<!--- - **University Strategic Planning:** Analyzing faculty([dashboard](https://ym205k-linli.shinyapps.io/FacultyTenureAnalysis/)) workload and performance, strategically discontinuing or launching programs, and studying student flows.-->
-<!--- **Federal Reporting and Board of Trustees' Overview KPIs:** Conducting historical analysis and regression modeling for student admissions, enrollment, financial aid, retention, completion, satisfaction, and career outcomes.-->
 
 ---
 
