@@ -35,7 +35,15 @@
                       {% else %}
                         {% assign child_domain = base_path %}
                       {% endif %}
-                      <li><a href="{{ child_domain }}{{ child.url }}">{{ child.title }}</a></li>
+                      <li>
+                        <a href="{{ child_domain }}{{ child.url }}">
+                          {% if child.description %}
+                            <strong>{{ child.title | escape }}</strong><span class="dropdown-description"> <span aria-hidden="true">｜</span> {{ child.description | escape }}</span>
+                          {% else %}
+                            {{ child.title }}
+                          {% endif %}
+                        </a>
+                      </li>
                     {% endfor %}
                   </ul>
                 </details>

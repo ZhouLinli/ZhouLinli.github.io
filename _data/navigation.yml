@@ -7,6 +7,8 @@ main:
     accent: tools
     children:
       - title: IssueCraft
+        description: "Articles + photos → magazine 📖"
         url: "/#issuecraft"
       - title: Narration Studio
+        description: "Script + your voice → audio 🎙️"
         url: "/#narration-studio"

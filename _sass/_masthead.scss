@@ -75,6 +75,8 @@
     margin: 0;
     padding: 0.25rem 0;
     min-width: 180px;
+    width: max-content;
+    max-width: min(26rem, calc(100vw - 2rem));
     list-style: none;
     background: #fff;
     border: 1px solid $border-color;
@@ -103,6 +105,7 @@
 .greedy-nav .hidden-links .dropdown-menu {
   position: static;
   min-width: 0;
+  width: auto;
   border: 0;
   box-shadow: none;
 }
@@ -119,6 +122,10 @@
   width: 100%;
   margin: 0;
   border-radius: 0;
+
+  .dropdown-description {
+    color: #4b5663;
+  }
 }
 
 .greedy-nav .has-dropdown .dropdown-menu > li > a::before {
