@@ -1,8 +1,6 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 
-{% include analytics.html %}
-{% include /comments-providers/scripts.html %}
-
+{% if page.mermaid %}
 <!-- Mermaid: renders <pre class="mermaid"> and ```mermaid fenced code blocks -->
 <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
 <script>
@@ -12,3 +10,4 @@
   });
   mermaid.run({ querySelector: '.mermaid, code.language-mermaid' });
 </script>
+{% endif %}

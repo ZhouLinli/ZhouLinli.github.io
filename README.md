@@ -2,11 +2,7 @@
 
 This is the source for [Linli Zhou’s personal website](https://zhoulinli.github.io/). It includes a homepage, an author profile, two writing sections, article pages, and a sitemap. You can download it, replace my content with yours, and publish your own site for free with a public GitHub repository.
 
-## 1. Download the site and create your repository
-
-Click **Code → Download ZIP** at the top of this repository. Unzip it and open the extracted folder. Create a new **public** repository on GitHub named `YOUR-USERNAME.github.io`, replacing `YOUR-USERNAME` with your GitHub username. Leave the new repository empty.
-
-## 2. Make it yours
+## Files to edit
 
 | What to change | Where to edit |
 | --- | --- |
@@ -15,6 +11,12 @@ Click **Code → Download ZIP** at the top of this repository. Unzip it and open
 | Headshot | Put your photo in `images/` and update `author.avatar` in `_config.yml`. Remove my photo from your copy. |
 | Top navigation | `_data/navigation.yml`. Match each menu URL to the destination page’s `permalink`. |
 | Section pages and articles | Adapt the pages in `_pages/` and the dated Markdown file in `_posts/`. Replace my articles and examples with your own work before publishing. |
+
+## 1. Download the site and create your repository
+
+Click **Code → Download ZIP** at the top of this repository. Unzip it and open the extracted folder. Create a new **public** repository on GitHub named `YOUR-USERNAME.github.io`, replacing `YOUR-USERNAME` with your GitHub username. Leave the new repository empty.
+
+## 2. Make it yours
 
 Start with a short bio, one or two projects, and a way to reach you. Add more navigation when you have content for it.
 
@@ -49,7 +51,7 @@ tags:
 ---
 ```
 
-Dated Markdown posts appear automatically on the current Development page and in the sitemap. To add a research article as a standalone page, use a file in `_pages/` with its own `permalink`, then link to it from the relevant section page. Keep existing permalinks when you move or rename files. If you change a public URL, use `redirect_from` in the destination page’s front matter.
+Dated Markdown posts appear automatically on the current Development page and in the sitemap. To add a research article as a standalone page, use a file in `_pages/` with its own `permalink`, then link to it from the relevant section page. Set `mermaid: true` for Mermaid diagrams or `math: true` for MathJax equations in the page’s front matter. Keep existing permalinks when you move or rename files. If you change a public URL, use `redirect_from` in the destination page’s front matter.
 
 ## Preview locally, if you want
 
