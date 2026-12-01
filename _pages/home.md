@@ -103,6 +103,14 @@ Exploring economic schools of thought — classical, Keynesian, behavioral, inst
 
 ---
 
+- [Research & Analytics]({{ "/Research/" | relative_url }})
+- [Professional Practice & BI]({{ "/Synthesis/" | relative_url }})
+
+{: .home-projects}
+### Please visit a repository of Linli's [Data Projects](https://github.com/ZhouLinli/RCodes4DataAnalystics) for more information.
+
+---
+
 ## Tools I Built
 
 <details class="home-disclosure" id="issuecraft">
