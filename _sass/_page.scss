@@ -34,6 +34,14 @@
   }
 }
 
+.page.page--expertise {
+  float: none;
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
 .page__title {
   margin-top: 0;
   line-height: 1;

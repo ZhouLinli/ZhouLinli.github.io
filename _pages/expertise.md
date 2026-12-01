@@ -2,6 +2,7 @@
 layout: single
 title: Explore My Expertise
 permalink: /Expertise/
+author_profile: false
 ---
 
 I share how I collect and analyze data, build tools, and communicate findings through articles, code samples, and presentations.

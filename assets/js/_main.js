@@ -41,6 +41,7 @@ $(document).ready(function(){
       // unfix
       Stickyfill.stop();
       $(".author__urls").hide();
+      $(".author__urls-wrapper button").attr("aria-expanded", "false").removeClass("open");
     }
   };
 
@@ -50,11 +51,11 @@ $(document).ready(function(){
     stickySideBar();
   });
 
-  // Follow menu drop down
-
+  // Author contact links on narrow screens
   $(".author__urls-wrapper button").on("click", function() {
-    $(".author__urls").fadeToggle("fast", function() {});
-    $(".author__urls-wrapper button").toggleClass("open");
+    var expanded = this.getAttribute("aria-expanded") !== "true";
+    $(this).attr("aria-expanded", String(expanded)).toggleClass("open", expanded);
+    $(".author__urls").toggle(expanded);
   });
 
   // init smooth scroll
