@@ -12,7 +12,8 @@ author_profile: true
 
 I built IssueCraft while putting together the OCAIR annual magazine. It turns Markdown articles and photos into a magazine-style PDF and an editable Word document.
 
-[Watch the IssueCraft demo](https://youtu.be/0kGxzXX1WqI) · [View IssueCraft on GitHub](https://github.com/ZhouLinli/issuecraft)
+<!-- [Watch the IssueCraft demo](https://youtu.be/0kGxzXX1WqI) ·  -->
+[View IssueCraft on GitHub](https://github.com/ZhouLinli/issuecraft)
 
 </div>
 </details>
@@ -23,7 +24,8 @@ I built IssueCraft while putting together the OCAIR annual magazine. It turns Ma
 
 I built Narration Studio to record walkthroughs without rerecording the whole script after every edit. On an Apple Silicon Mac, it generates English, Mandarin Chinese, and Japanese narration from a saved voice sample and exports WAV files.
 
-[Watch the Narration Studio demo](https://youtu.be/7LcVNV4ceNU) · [View Narration Studio on GitHub](https://github.com/ZhouLinli/narration-studio)
+<!-- [Watch the Narration Studio demo](https://youtu.be/7LcVNV4ceNU) ·  -->
+[Try IssueCraft on GitHub](https://github.com/ZhouLinli/narration-studio)
 
 </div>
 </details>
@@ -34,7 +36,8 @@ I built Narration Studio to record walkthroughs without rerecording the whole sc
 
 I built Portfolio Launchpad to help you share your work in one link. Start with the template behind this site, add your own bio, projects, and articles, and publish your portfolio for free with GitHub Pages.
 
-[Watch the Portfolio Launchpad demo](https://youtu.be/7_xKR3H7poo) · [View the template on GitHub](https://github.com/ZhouLinli/ZhouLinli.github.io)
+<!-- [Watch the Portfolio Launchpad demo](https://youtu.be/7_xKR3H7poo) ·  -->
+[Use the template on GitHub](https://github.com/ZhouLinli/ZhouLinli.github.io)
 
 </div>
 </details>
