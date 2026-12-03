@@ -14,8 +14,9 @@ external_articles:
 I write about analytics, institutional research, and how to communicate findings.
 {: #articles}
 
-{% assign research_articles = site.pages | where_exp: 'article', 'article.article_section != nil' %}
-{% assign articles = site.posts | concat: research_articles | concat: page.external_articles %}
+{% assign expertise_posts = site.posts | where_exp: 'article', 'article.expertise_list != false' %}
+{% assign research_articles = site.pages | where_exp: 'article', 'article.article_section != nil' | where_exp: 'article', 'article.expertise_list != false' %}
+{% assign articles = expertise_posts | concat: research_articles | concat: page.external_articles %}
 {% comment %}Article entries expose different date types. Sort their ISO dates as text.{% endcomment %}
 {%- capture article_order -%}
   {%- for article in articles -%}

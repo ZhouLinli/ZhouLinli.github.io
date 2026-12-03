@@ -23,7 +23,7 @@ I built IssueCraft while putting together the OCAIR annual magazine. It turns Ma
 
 I built Narration Studio to record walkthroughs without rerecording the whole script after every edit. On an Apple Silicon Mac, it generates English, Mandarin Chinese, and Japanese narration from a saved voice sample and exports WAV files.
 
-[Read the Narration Studio walkthrough]({{ '/posts/2026/11/local-ai-narration-on-mac/' | relative_url }}) · [View Narration Studio on GitHub](https://github.com/ZhouLinli/narration-studio)
+[Watch the Narration Studio demo](https://youtu.be/7LcVNV4ceNU) · [View Narration Studio on GitHub](https://github.com/ZhouLinli/narration-studio)
 
 </div>
 </details>

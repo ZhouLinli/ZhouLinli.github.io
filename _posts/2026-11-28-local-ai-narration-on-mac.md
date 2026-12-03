@@ -5,6 +5,7 @@ date: 2026-11-28
 permalink: /posts/2026/11/local-ai-narration-on-mac/
 excerpt: "Generate English, Mandarin Chinese, and Japanese narration locally on an Apple Silicon Mac, then edit the WAV in iMovie."
 expertise_topic: AI & Workflow Automation
+expertise_list: false
 related: false
 tags:
   - AI
